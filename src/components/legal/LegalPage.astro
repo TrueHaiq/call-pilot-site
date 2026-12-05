@@ -1,0 +1,222 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import Base from "../../layouts/Base.astro";
+import Nav from "../home/Nav.astro";
+import FinalFooter from "../home/FinalFooter.astro";
+import Cloud from "../home/Cloud.astro";
+import Icon from "../home/Icon.astro";
+import Inline from "./Inline.astro";
+import { home } from "../../i18n/home";
+import { legal, legalUi, type LegalSlug } from "../../i18n/legal";
+import type { Locale } from "../../i18n/ui";
+import { siteHref } from "../../i18n/links";
+
+interface Props {
+  locale: Locale;
+  slug: LegalSlug;
+}
+const { locale, slug } = Astro.props;
+const doc = legal[slug][locale];
+const ui = legalUi[locale];
+const t = home[locale];
+const slugs: LegalSlug[] = ["privacy", "terms"];
+const pad = (n: number) => String(n).padStart(2, "0");
+
+// Splits text into plain runs, links to the other legal page ([label](terms)) and placeholders ({{...}}).
+type Run = { text: string } | { label: string; href: string } | { todo: string };
+const inline = (text: string): Run[] =>
+  text.split(/(\[[^\]]+\]\((?:privacy|terms)\)|\{\{[^}]+\}\})/).map((part) => {
+    const link = part.match(/^\[([^\]]+)\]\((privacy|terms)\)$/);
+    if (link) return { label: link[1], href: getRelativeLocaleUrl(locale, link[2]) };
+    const todo = part.match(/^\{\{([^}]+)\}\}$/);
+    if (todo) return { todo: todo[1] };
+    return { text: part };
+  });
+---
+
+<Base title={doc.meta.title} description={doc.meta.description}>
+  <Nav t={t.nav} locale={locale} path={slug} />
+
+  <!-- Sky header: the same daylight as the home hero, short, settling into the page on a cloud bank. -->
+  <header data-nav-sky class="legal-sky relative overflow-hidden">
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute -top-[520px] h-[1000px] w-[1200px] opacity-55 ltr:-right-[560px] rtl:-left-[560px]"
+      style="background: radial-gradient(closest-side, rgb(255 255 255 / 0.85), rgb(255 244 220 / 0.5) 12%, rgb(255 230 184 / 0.16) 35%, transparent 100%)"
+    ></div>
+
+    <div class="relative z-10 mx-auto flex max-w-[860px] flex-col items-center px-5 pt-[120px] pb-[176px] text-center text-white lg:pt-[176px] lg:pb-[230px]" data-reveal>
+      <nav aria-label={ui.docsLabel} class="glass-dark inline-flex rounded-full p-1 text-[14px] lg:text-[15px]">
+        {slugs.map((s) => (
+          <a
+            href={getRelativeLocaleUrl(locale, s)}
+            aria-current={s === slug ? "page" : undefined}
+            class="rounded-full px-4 py-2 text-white/90 transition-[background-color,color] duration-200 hover:text-white aria-[current=page]:bg-white aria-[current=page]:font-medium aria-[current=page]:text-ink lg:px-5"
+          >
+            {ui.tabs[s]}
+          </a>
+        ))}
+      </nav>
+      <h1 class="mt-6 text-balance text-[40px] leading-[1.15] font-bold tracking-[-0.02em] lg:mt-8 lg:text-[72px] lg:leading-[1.1]">{doc.title}</h1>
+      <p class="mt-4 max-w-[540px] text-[16px] leading-[1.6] text-balance text-white/90 lg:mt-5 lg:max-w-[600px] lg:text-[20px]">{doc.lead}</p>
+      <p class="mt-6 inline-flex items-center gap-2 text-[14px] text-white/90 lg:mt-7 lg:text-[15px]">
+        <span class="size-1.5 rounded-full bg-amber" aria-hidden="true"></span>
+        {ui.updated}: <time datetime={doc.updatedIso}>{doc.updated}</time>
+      </p>
+    </div>
+
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-[170px] select-none [--cs:0.55] lg:h-[240px] lg:[--cs:0.9]" data-parallax-root>
+      <Cloud name="far-l" x={-700} y={20} class="opacity-75" parallax={40} />
+      <Cloud name="far-r" x={120} y={0} class="opacity-75" parallax={40} />
+      <Cloud name="floor" x={-1050} y={110} />
+    </div>
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-[60px] bg-gradient-to-b from-white/0 to-white lg:h-[90px]"></div>
+  </header>
+
+  <main class="mx-auto max-w-[1120px] px-5 pt-8 pb-24 lg:px-0 lg:pt-14 lg:pb-36">
+    <div class="lg:grid lg:grid-cols-[264px_minmax(0,1fr)] lg:gap-20">
+      <!-- Contents: a sticky rail on desktop, a collapsible card on phones. -->
+      <aside>
+        <details class="group mb-8 rounded-[22px] border border-line bg-white px-5 lg:hidden" data-toc-mobile>
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 text-[16px] font-medium text-ink [&::-webkit-details-marker]:hidden">
+            {ui.toc}
+            <span class="grid size-8 shrink-0 place-items-center rounded-full bg-[#eef2f7] transition-[background-color,color] duration-200 group-open:bg-ink group-open:text-white">
+              <Icon name="plus" size={16} class="group-open:hidden" />
+              <Icon name="minus" size={16} class="hidden group-open:block" />
+            </span>
+          </summary>
+          <ol class="flex flex-col pb-3">
+            {doc.sections.map((s, i) => (
+              <li>
+                <a href={`#${s.id}`} class="flex gap-3 rounded-xl px-2 py-2.5 text-[15px] text-ink-muted hover:bg-sky-50 hover:text-ink">
+                  <span class="num w-6 shrink-0 text-ink-subtle">{pad(i + 1)}</span>{s.title}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </details>
+
+        <div class="sticky top-[112px] hidden lg:block">
+          <nav aria-label={ui.toc}>
+            <p class="text-[13px] font-semibold text-ink-subtle">{ui.toc}</p>
+            <ol class="mt-4 flex flex-col border-s border-line">
+              {doc.sections.map((s, i) => (
+                <li>
+                  <a
+                    href={`#${s.id}`}
+                    data-toc-link
+                    class="-ms-px flex gap-3 border-s-2 border-transparent py-[7px] ps-4 text-[15px] leading-[1.45] text-ink-muted transition-[color,border-color] duration-200 hover:text-ink aria-[current=true]:border-sky-800 aria-[current=true]:font-medium aria-[current=true]:text-ink"
+                  >
+                    <span class="num w-5 shrink-0 text-[13px] leading-[1.7] text-ink-subtle">{pad(i + 1)}</span>{s.title}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+
+          <div class="mt-10 rounded-[22px] bg-tint p-5">
+            <p class="text-[15px] font-medium text-ink">{ui.questions}</p>
+            <p class="mt-1 text-[14px] leading-[1.5] text-ink-muted">{ui.questionsSub}</p>
+            <a href={siteHref(locale, "#demo", false)} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-2.5 text-[14px] font-medium text-white">{ui.contact}</a>
+          </div>
+        </div>
+      </aside>
+
+      <article class="min-w-0 lg:max-w-[720px]">
+        <!-- The short version, before the full text. -->
+        <section aria-labelledby="summary-title" class="relative overflow-hidden rounded-[28px] border border-sky-100 p-6 lg:p-9" style="background: linear-gradient(160deg, #eef5fd 0%, #f7fafe 55%, #ffffff 100%)">
+          <h2 id="summary-title" class="text-[20px] font-semibold text-ink lg:text-[24px]">{ui.summary}</h2>
+          <ul class="mt-5 flex flex-col gap-4">
+            {doc.summary.map((item) => (
+              <li class="flex gap-3 text-[16px] leading-[1.6] text-ink lg:text-[17px]">
+                <span class="mt-[3px] grid size-6 shrink-0 place-items-center rounded-full bg-white text-sky-800 shadow-[0_2px_6px_-1px_rgb(27_58_107/0.18)]">
+                  <Icon name="check" size={13} stroke={2.5} />
+                </span>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p class="mt-6 text-[13px] leading-[1.5] text-ink-muted lg:text-[14px]">{ui.summaryNote}</p>
+        </section>
+
+        {doc.sections.map((s, i) => (
+          <section id={s.id} class="mt-10 border-t border-line pt-10 lg:mt-12 lg:pt-12" data-toc-section>
+            <h2 class="flex items-baseline gap-3 text-balance text-[22px] leading-[1.3] font-semibold text-ink lg:gap-4 lg:text-[28px]">
+              <span class="num text-[15px] font-medium text-sky-800 lg:text-[16px]">{pad(i + 1)}</span>
+              {s.title}
+            </h2>
+            {s.body.map((block) =>
+              typeof block === "string" ? (
+                <p class="mt-4 text-[16px] leading-[1.75] text-ink/80 lg:text-[17px]">
+                  {inline(block).map((p) => <Inline run={p} />)}
+                </p>
+              ) : (
+                <ul class="mt-4 flex list-disc flex-col gap-3 ps-5 text-[16px] leading-[1.75] text-ink/80 marker:text-sky-600 lg:text-[17px]">
+                  {block.list.map((item) => (
+                    <li class="ps-1">
+                      {inline(item).map((p) => <Inline run={p} />)}
+                    </li>
+                  ))}
+                </ul>
+              ),
+            )}
+          </section>
+        ))}
+
+        <!-- Phones: the help card follows the text instead of the rail. -->
+        <div class="mt-14 rounded-[22px] bg-tint p-5 lg:hidden">
+          <p class="text-[15px] font-medium text-ink">{ui.questions}</p>
+          <p class="mt-1 text-[14px] leading-[1.5] text-ink-muted">{ui.questionsSub}</p>
+          <a href={siteHref(locale, "#demo", false)} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-3 text-[15px] font-medium text-white">{ui.contact}</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <FinalFooter t={t} locale={locale} cta={false} />
+</Base>
+
+<style is:global>
+  /* Deeper blue held behind the text for contrast, then the usual sky fade. */
+  .legal-sky {
+    background: linear-gradient(180deg, #1f6bd6 0%, #2a74dc 45%, #4f95ea 68%, #9ccbf5 86%, #e6f2fd 96%, #ffffff 100%);
+  }
+  .legal-link {
+    color: var(--color-sky-800);
+    text-decoration: underline;
+    text-decoration-color: var(--color-sky-300);
+    text-underline-offset: 4px;
+    transition: text-decoration-color 150ms ease;
+  }
+  .legal-link:hover {
+    text-decoration-color: currentColor;
+  }
+  /* Company details still to fill in: loud on purpose so they can't ship unnoticed. */
+  .legal-todo {
+    background: var(--color-amber-soft);
+    color: var(--color-amber-ink);
+    border-radius: 4px;
+    padding-inline: 4px;
+    font-weight: 500;
+  }
+</style>
+
+<script>
+  // Contents rail follows the section being read.
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>("[data-toc-link]"));
+  const sections = Array.from(document.querySelectorAll<HTMLElement>("[data-toc-section]"));
+  const mark = (id: string) => links.forEach((a) => a.setAttribute("aria-current", String(a.hash === `#${id}`)));
+  const spy = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) if (e.isIntersecting) mark(e.target.id);
+    },
+    { rootMargin: "-20% 0px -70% 0px" },
+  );
+  sections.forEach((s) => spy.observe(s));
+
+  // Phones: choosing a section closes the contents card.
+  const mobileToc = document.querySelector<HTMLDetailsElement>("[data-toc-mobile]");
+  mobileToc?.addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest("a")) mobileToc.open = false;
+  });
+</script>

@@ -1,6 +1,7 @@
 ---
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { locales, type Locale } from "../../i18n/ui";
+import { siteHref } from "../../i18n/links";
 import type { HomeContent } from "../../i18n/home";
 import Logo from "./Logo.astro";
 import Icon from "./Icon.astro";
@@ -8,8 +9,12 @@ import Icon from "./Icon.astro";
 interface Props {
   t: HomeContent["nav"];
   locale: Locale;
+  /** Page path without locale ("" for home). Off the home page, section links go back to home. */
+  path?: string;
 }
-const { t, locale } = Astro.props;
+const { t, locale, path = "" } = Astro.props;
+const onHome = path === "";
+const href = (h: string) => siteHref(locale, h, onHome);
 const other: Locale = locale === "he" ? "en" : "he";
 const otherLabel = other === "en" ? "EN" : "עב";
 const dir = locales[locale].dir;
@@ -22,21 +27,21 @@ const dir = locales[locale].dir;
     dir="ltr"
     class="glass-dark relative mx-auto flex h-[60px] max-w-[1120px] items-center justify-between rounded-full ps-4 pe-2 text-white transition-[background-color,color,border-color,box-shadow] duration-300 lg:h-16 lg:ps-6 lg:pe-2.5 group-data-scrolled/nav:border-line group-data-scrolled/nav:bg-white/85 group-data-scrolled/nav:text-ink group-data-scrolled/nav:shadow-[0_10px_30px_-12px_rgb(18_32_58/0.18)]"
   >
-    <a href="#hero" aria-label={t.home} class="flex items-center rounded-full">
+    <a href={onHome ? "#hero" : getRelativeLocaleUrl(locale, "")} aria-label={t.home} class="flex items-center rounded-full">
       <Logo size="md" class="max-lg:scale-[0.85] max-lg:origin-left" />
     </a>
 
     <ul dir={dir} class="hidden items-center gap-3 text-[15px] lg:flex">
       {t.links.map((l) => (
-        <li><a href={l.href} data-nav-link class="rounded-full px-3.5 py-1.5 opacity-90 transition-[opacity,background-color] duration-200 hover:opacity-100 aria-[current=true]:bg-white/18 aria-[current=true]:font-medium aria-[current=true]:opacity-100 group-data-scrolled/nav:aria-[current=true]:bg-sky-50 group-data-scrolled/nav:aria-[current=true]:text-sky-800">{l.label}</a></li>
+        <li><a href={href(l.href)} data-nav-link class="rounded-full px-3.5 py-1.5 opacity-90 transition-[opacity,background-color] duration-200 hover:opacity-100 aria-[current=true]:bg-white/18 aria-[current=true]:font-medium aria-[current=true]:opacity-100 group-data-scrolled/nav:aria-[current=true]:bg-sky-50 group-data-scrolled/nav:aria-[current=true]:text-sky-800">{l.label}</a></li>
       ))}
     </ul>
 
     <div class="hidden items-center gap-5 lg:flex">
-      <a href={getRelativeLocaleUrl(other, "")} hreflang={locales[other].hreflang} lang={other} class="rounded-md text-[13px] font-medium opacity-90 hover:opacity-100">
+      <a href={getRelativeLocaleUrl(other, path)} hreflang={locales[other].hreflang} lang={other} class="rounded-md text-[13px] font-medium opacity-90 hover:opacity-100">
         {otherLabel}
       </a>
-      <a href="#demo" dir={dir} class="btn btn-light rounded-full bg-white px-5 py-2.5 text-[15px] font-medium text-ink group-data-scrolled/nav:bg-ink group-data-scrolled/nav:text-white">
+      <a href={href("#demo")} dir={dir} class="btn btn-light rounded-full bg-white px-5 py-2.5 text-[15px] font-medium text-ink group-data-scrolled/nav:bg-ink group-data-scrolled/nav:text-white">
         {t.cta}
       </a>
     </div>
@@ -63,15 +68,15 @@ const dir = locales[locale].dir;
     >
       <ul class="flex flex-col">
         {t.links.map((l) => (
-          <li><a href={l.href} class="block rounded-xl px-4 py-3 text-[17px] hover:bg-sky-50">{l.label}</a></li>
+          <li><a href={href(l.href)} class="block rounded-xl px-4 py-3 text-[17px] hover:bg-sky-50">{l.label}</a></li>
         ))}
         <li>
-          <a href={getRelativeLocaleUrl(other, "")} hreflang={locales[other].hreflang} lang={other} class="block rounded-xl px-4 py-3 text-[17px] text-ink-muted hover:bg-sky-50">
+          <a href={getRelativeLocaleUrl(other, path)} hreflang={locales[other].hreflang} lang={other} class="block rounded-xl px-4 py-3 text-[17px] text-ink-muted hover:bg-sky-50">
             {locales[other].label}
           </a>
         </li>
       </ul>
-      <a href="#demo" class="btn btn-ink mt-2 block rounded-full bg-ink py-3.5 text-center text-[16px] font-medium text-white">{t.cta}</a>
+      <a href={href("#demo")} class="btn btn-ink mt-2 block rounded-full bg-ink py-3.5 text-center text-[16px] font-medium text-white">{t.cta}</a>
     </div>
   </nav>
 </header>
@@ -108,9 +113,9 @@ const dir = locales[locale].dir;
   menu?.addEventListener("click", (e) => {
     if ((e.target as HTMLElement).closest("a")) set(false);
   });
-  // Pinned bar: switch to the light style once the hero's sky is behind us.
+  // Pinned bar: switch to the light style once the hero's sky (or a page's sky header) is behind us.
   const header = document.querySelector<HTMLElement>("[data-nav]");
-  const hero = document.getElementById("hero");
+  const hero = document.getElementById("hero") ?? document.querySelector<HTMLElement>("[data-nav-sky]");
   const onScroll = () => {
     const limit = (hero?.offsetHeight ?? 1200) * 0.42;
     header?.toggleAttribute("data-scrolled", window.scrollY > limit);
@@ -120,7 +125,12 @@ const dir = locales[locale].dir;
 
   // Highlight the link of the section being read.
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>("[data-nav-link]"));
-  const sections = links.map((a) => document.querySelector<HTMLElement>(a.getAttribute("href") ?? "")).filter((s): s is HTMLElement => !!s);
+  // Only same-page anchors are spied on; off the home page the links point back to home.
+  const sections = links
+    .map((a) => a.getAttribute("href") ?? "")
+    .filter((h) => h.startsWith("#"))
+    .map((h) => document.querySelector<HTMLElement>(h))
+    .filter((s): s is HTMLElement => !!s);
   const spy = new IntersectionObserver(
     (entries) => {
       for (const e of entries) {

@@ -271,15 +271,41 @@ const he = {
   },
   footer: {
     columns: [
-      { title: "מוצר", links: ["סוכני AI לשיחות", "וואטסאפ והודעות", "דשבורד לקוחות", "אוטומציות"] },
-      { title: "חברה", links: ["אודות", "צרו קשר", "מחירים"] },
-      { title: "משפטי", links: ["מדיניות פרטיות", "הצהרת נגישות", "תנאי שימוש", "מדיניות עוגיות"] },
+      {
+        title: "מוצר",
+        links: [
+          { label: "סוכני AI לשיחות", href: "#features" },
+          { label: "וואטסאפ והודעות", href: "#features" },
+          { label: "דשבורד לקוחות", href: "#features" },
+          { label: "אוטומציות", href: "#features" },
+        ],
+      },
+      {
+        title: "חברה",
+        links: [
+          { label: "אודות", href: null },
+          { label: "צרו קשר", href: "#demo" },
+          { label: "מחירים", href: "#pricing" },
+        ],
+      },
+      {
+        title: "משפטי",
+        links: [
+          { label: "מדיניות פרטיות", href: "privacy" },
+          { label: "הצהרת נגישות", href: null },
+          { label: "תנאי שימוש", href: "terms" },
+          { label: "מדיניות עוגיות", href: "privacy#cookies" },
+        ],
+      },
     ],
     copyright: "© 2026 CallPilot",
   },
 };
 
-export type HomeContent = typeof he;
+export type FooterLink = { label: string; href: string | null };
+export type HomeContent = Omit<typeof he, "footer"> & {
+  footer: { columns: { title: string; links: FooterLink[] }[]; copyright: string };
+};
 
 const en: HomeContent = {
   meta: {
@@ -548,9 +574,32 @@ const en: HomeContent = {
   },
   footer: {
     columns: [
-      { title: "Product", links: ["AI voice agents", "WhatsApp and SMS", "Customer dashboard", "Automations"] },
-      { title: "Company", links: ["About", "Contact", "Pricing"] },
-      { title: "Legal", links: ["Privacy policy", "Accessibility statement", "Terms of use", "Cookie policy"] },
+      {
+        title: "Product",
+        links: [
+          { label: "AI voice agents", href: "#features" },
+          { label: "WhatsApp and SMS", href: "#features" },
+          { label: "Customer dashboard", href: "#features" },
+          { label: "Automations", href: "#features" },
+        ],
+      },
+      {
+        title: "Company",
+        links: [
+          { label: "About", href: null },
+          { label: "Contact", href: "#demo" },
+          { label: "Pricing", href: "#pricing" },
+        ],
+      },
+      {
+        title: "Legal",
+        links: [
+          { label: "Privacy policy", href: "privacy" },
+          { label: "Accessibility statement", href: null },
+          { label: "Terms of use", href: "terms" },
+          { label: "Cookie policy", href: "privacy#cookies" },
+        ],
+      },
     ],
     copyright: "© 2026 CallPilot",
   },

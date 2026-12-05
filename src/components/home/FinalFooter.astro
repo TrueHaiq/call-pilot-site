@@ -1,12 +1,17 @@
 ---
 import type { HomeContent } from "../../i18n/home";
+import type { Locale } from "../../i18n/ui";
+import { siteHref } from "../../i18n/links";
 import Logo from "./Logo.astro";
 import Cloud from "./Cloud.astro";
 
 interface Props {
   t: HomeContent;
+  locale: Locale;
+  /** Home page shows the closing demo CTA; other pages show the footer under the clouds only. */
+  cta?: boolean;
 }
-const { t } = Astro.props;
+const { t, locale, cta = true } = Astro.props;
 ---
 
 <div class="relative overflow-hidden" style="background: var(--sky-footer)" data-parallax-root>
@@ -17,6 +22,7 @@ const { t } = Astro.props;
     <Cloud name="bank-r" x={260} y={-40} class="opacity-85" />
   </div>
 
+  {cta ? (
   <section id="demo" class="relative flex flex-col items-center px-5 pt-[260px] text-center text-white lg:pt-[400px]">
     <h2 class="text-[36px] leading-[1.22] font-bold tracking-[-0.02em] lg:text-[72px] lg:leading-[1.15]" data-reveal>
       {t.final.title[0]}<br />{t.final.title[1]}
@@ -31,6 +37,9 @@ const { t } = Astro.props;
       </a>
     </div>
   </section>
+  ) : (
+    <div aria-hidden="true" class="h-[240px] lg:h-[340px]"></div>
+  )}
 
   <footer class="relative mx-auto mt-[72px] max-w-[1120px] px-5 text-white lg:mt-[100px] lg:px-0">
     <div class="flex flex-col gap-7 border-t border-white/25 pt-8 lg:flex-row lg:justify-between lg:rtl:flex-row-reverse lg:gap-0 lg:pt-10">
@@ -43,7 +52,7 @@ const { t } = Astro.props;
           <div>
             <p class="text-[14px] font-semibold lg:text-[15px]">{col.title}</p>
             <ul class="mt-3 flex flex-col gap-3 lg:mt-3.5 lg:gap-3.5">
-              {col.links.map((l) => <li><a href="#" class="rounded text-[14px] text-white/80 hover:text-white lg:text-[15px]">{l}</a></li>)}
+              {col.links.map((l) => <li><a href={siteHref(locale, l.href, cta)} class="rounded text-[14px] text-white/80 hover:text-white lg:text-[15px]">{l.label}</a></li>)}
             </ul>
           </div>
         ))}

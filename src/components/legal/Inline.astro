@@ -1,0 +1,9 @@
+---
+// One run of legal text: plain text, a link to the other legal page, or a placeholder to fill in.
+interface Props {
+  run: { text: string } | { label: string; href: string } | { todo: string };
+}
+const { run } = Astro.props;
+---
+
+{"href" in run ? <a href={run.href} class="legal-link">{run.label}</a> : "todo" in run ? <mark class="legal-todo">{run.todo}</mark> : run.text}
