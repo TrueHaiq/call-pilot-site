@@ -260,6 +260,7 @@ const he = {
       {
         q: "איך נשמר המידע של הלקוחות שלנו?",
         a: "המערכת בנויה לפי חוק הגנת הפרטיות ותיקון 13: הודעה על הקלטה בתחילת כל שיחה, שליטה בזמן השמירה ומחיקה לפי בקשה.",
+        link: { label: "למדיניות הפרטיות", href: "privacy" },
       },
     ],
   },
@@ -563,6 +564,7 @@ const en: HomeContent = {
       {
         q: "How is our customers' data handled?",
         a: "The system is built for Israeli privacy law, including Amendment 13: a recording notice at the start of every call, control over retention, and deletion on request.",
+        link: { label: "Read our privacy policy", href: "privacy" },
       },
     ],
   },
