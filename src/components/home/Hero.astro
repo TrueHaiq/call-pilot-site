@@ -29,10 +29,10 @@ const { t } = Astro.props;
     </h1>
     <p class="mt-[18px] max-w-[640px] text-[16px] leading-[1.6] text-balance text-white/90 md:text-[18px] lg:mt-[26px] lg:max-w-[700px] lg:text-[20px] lg:leading-[31px]" data-hero-item>{t.hero.sub.split(", ").map((part, i, all) => <>{part}{i < all.length - 1 && <>,<br class="hidden lg:inline" /> </>}</>)}</p>
     <div class="mt-6 flex w-full max-w-[335px] flex-col gap-2.5 sm:w-auto sm:max-w-none sm:flex-row lg:mt-[26px] lg:gap-3" data-hero-item>
-      <a href={APP_URL} class="btn btn-light rounded-full bg-white px-8 py-4 text-[16px] font-medium text-ink">
+      <a href={APP_URL} class="btn btn-light rounded-full bg-white px-6 py-3 text-center text-[16px] font-medium text-ink">
         {t.hero.primary}
       </a>
-      <a href="#pricing" class="btn btn-glass glass-dark rounded-full px-8 py-4 text-[16px] font-medium text-white">
+      <a href="#pricing" class="btn btn-glass glass-dark rounded-full px-6 py-3 text-center text-[16px] font-medium text-white">
         {t.hero.secondary}
       </a>
     </div>
