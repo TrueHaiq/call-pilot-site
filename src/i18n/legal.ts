@@ -62,8 +62,8 @@ const privacyHe: LegalDoc = {
   },
   title: "מדיניות פרטיות",
   lead: "איך אנחנו אוספים, משתמשים, שומרים ומאבטחים מידע אישי של משתמשי האתר והשירות.",
-  updated: "5 בדצמבר 2026",
-  updatedIso: "2026-12-05",
+  updated: "12 בדצמבר 2026",
+  updatedIso: "2026-12-12",
   summary: [
     "אנחנו אוספים פרטי קשר, נתוני שימוש והמידע שאתם מזינים למערכת, ומשתמשים בהם כדי להפעיל ולשפר את השירות.",
     "מידע על הלקוחות שלכם, כמו הקלטות ותמלולים, אנחנו מעבדים מטעמכם ולפי ההנחיות שלכם.",
@@ -75,7 +75,7 @@ const privacyHe: LegalDoc = {
       id: "general",
       title: "כללי",
       body: [
-        "מדיניות פרטיות זו מתארת כיצד {{שם החברה בע״מ}}, ח.פ. {{מספר חברה}} (״CallPilot״ או ״אנחנו״), אוספת, משתמשת, שומרת ומאבטחת מידע אישי של משתמשי האתר והשירות.",
+        "מדיניות פרטיות זו מתארת כיצד קול פיילוט, ע.מ. 214243628 (״CallPilot״ או ״אנחנו״), אוספת, משתמשת, שומרת ומאבטחת מידע אישי של משתמשי האתר והשירות.",
         "המדיניות נועדה לעמוד, בין היתר, בדרישות חוק הגנת הפרטיות, התשמ״א-1981, לרבות תיקון מס׳ 13 לחוק, ותקנות הגנת הפרטיות (אבטחת מידע), התשע״ז-2017, כפי שהם חלים על פעילותנו.",
         "המדיניות מתפרסמת בעברית ובאנגלית. במקרה של סתירה ביניהן, הנוסח העברי הוא הקובע.",
       ],
@@ -97,7 +97,7 @@ const privacyHe: LegalDoc = {
       id: "customer-data",
       title: "מידע שאנחנו מעבדים עבור הלקוחות שלנו",
       body: [
-        "עסקים שמשתמשים ב־CallPilot (״הלקוחות שלנו״) מנהלים באמצעותו שיחות והודעות, בטלפון, בווטסאפ וב־SMS, עם אנשים שפונים אליהם או שהם פונים אליהם.",
+        "עסקים שמשתמשים ב־CallPilot (״הלקוחות שלנו״) מנהלים באמצעותו שיחות והודעות, בטלפון ובווטסאפ, עם אנשים שפונים אליהם או שהם פונים אליהם.",
         "במסגרת זו אנחנו מעבדים, בין היתר, מספרי טלפון, הקלטות שיחות, תמלולים, סיכומים, תוכן הודעות ומידע שנמסר במהלך השיחה. בהתאם לאופי העסק ולמה שנאמר בשיחה, המידע עשוי לכלול גם מידע בעל רגישות מיוחדת.",
         "שיחות והודעות מעובדות באמצעות מערכות לזיהוי דיבור, מודלי שפה ויצירת קול, כדי לנהל את השיחה, לתמלל אותה ולסכם אותה.",
         "לגבי מידע זה, הלקוח שלנו הוא בעל השליטה במאגר, ואנחנו מחזיקים ומעבדים את המידע מטעמו ולפי הנחיותיו. השימוש של הלקוח במידע כפוף למדיניות הפרטיות שלו.",
@@ -113,6 +113,7 @@ const privacyHe: LegalDoc = {
             "אספקת השירות, הפעלה שוטפת ושיפור המוצר.",
             "ניהול חשבון משתמש, תמיכה טכנית, מניעת הונאה ואבטחת מידע.",
             "עמידה בדרישות הדין, טיפול בפניות ואכיפת [תנאי השימוש](terms).",
+            "יצירת מידע מצרפי ואנונימי שאינו מזהה אדם, כמו מדדי ביצוע ושימוש, לצורך שיפור השירות.",
             "שליחת עדכונים תפעוליים או שיווקיים בהתאם לדין ולהרשאות שבחרתם.",
           ],
         },
@@ -131,8 +132,9 @@ const privacyHe: LegalDoc = {
       id: "retention-security",
       title: "שמירת מידע ואבטחת מידע",
       body: [
-        "אנחנו נוקטים אמצעים סבירים ומקובלים לאבטחת מידע, לרבות בקרות גישה, הפרדת הרשאות, תיעוד פעולות ואמצעי הגנה טכנולוגיים.",
-        "המידע יישמר למשך הזמן הנדרש למתן השירות, לעמידה בחובות לפי דין, לפתרון מחלוקות ולאכיפת זכויות. מידע שאנחנו מעבדים עבור הלקוחות שלנו נשמר לפי ההגדרות וההנחיות שלהם.",
+        "אנחנו נוקטים אמצעים סבירים ומקובלים לאבטחת מידע בהתאם לתקנות הגנת הפרטיות (אבטחת מידע), לרבות הפרדה לוגית בין המידע של לקוחות שונים, תקשורת מוצפנת, בקרות גישה, הפרדת הרשאות ותיעוד גישה ופעולות.",
+        "הגישה למידע מוגבלת לעובדים מורשים בלבד, שמחויבים בסודיות ועברו הדרכה באבטחת מידע.",
+        "המידע יישמר למשך הזמן הנדרש למתן השירות, לעמידה בחובות לפי דין, לפתרון מחלוקות ולאכיפת זכויות. מידע שאנחנו מעבדים עבור הלקוחות שלנו נשמר לפי ההגדרות וההנחיות שלהם, ובסיום ההתקשרות עם הלקוח נמחק באופן מאובטח, גם אצל ספקי המשנה שלנו.",
       ],
     },
     {
@@ -195,7 +197,7 @@ const privacyHe: LegalDoc = {
       id: "contact",
       title: "יצירת קשר",
       body: [
-        "לפניות בנושא פרטיות, ובכלל זה בקשות לעיון, תיקון או מחיקה, כתבו לנו לכתובת {{אימייל לפניות פרטיות}} או בדואר אל {{כתובת רשומה של החברה}}.",
+        "לפניות בנושא פרטיות, ובכלל זה בקשות לעיון, תיקון או מחיקה, כתבו לנו לכתובת support@callpilot.co.il או בדואר אל רחוב אליעזר מזל 4, ראשון לציון.",
         "בפנייה ציינו פרטים מזהים בסיסיים, כדי שנוכל לטפל בבקשה באופן מאובטח.",
       ],
     },
@@ -209,8 +211,8 @@ const privacyEn: LegalDoc = {
   },
   title: "Privacy policy",
   lead: "How we collect, use, store and protect the personal information of people who use our website and service.",
-  updated: "December 5, 2026",
-  updatedIso: "2026-12-05",
+  updated: "December 12, 2026",
+  updatedIso: "2026-12-12",
   summary: [
     "We collect contact details, usage data and the information you enter into the system, and use them to run and improve the service.",
     "Information about your customers, such as recordings and transcripts, we process on your behalf and according to your instructions.",
@@ -222,7 +224,7 @@ const privacyEn: LegalDoc = {
       id: "general",
       title: "General",
       body: [
-        "This privacy policy describes how {{Company name Ltd.}}, company number {{company number}} (“CallPilot” or “we”), collects, uses, stores and protects the personal information of users of its website and service.",
+        "This privacy policy describes how CallPilot, business number 214243628 (“we”), collects, uses, stores and protects the personal information of users of its website and service.",
         "The policy is intended to meet, among others, the requirements of the Israeli Protection of Privacy Law, 5741-1981, including Amendment No. 13, and the Protection of Privacy Regulations (Data Security), 5777-2017, as they apply to our activity.",
         "This policy is published in Hebrew and English. If the two differ, the Hebrew version prevails.",
       ],
@@ -244,7 +246,7 @@ const privacyEn: LegalDoc = {
       id: "customer-data",
       title: "Information we process for our customers",
       body: [
-        "Businesses that use CallPilot (“our customers”) use it to hold calls and message conversations, by phone, WhatsApp and SMS, with people who contact them or whom they contact.",
+        "Businesses that use CallPilot (“our customers”) use it to hold calls and message conversations, by phone and WhatsApp, with people who contact them or whom they contact.",
         "In doing so we process, among other things, phone numbers, call recordings, transcripts, summaries, message content and information shared during the conversation. Depending on the business and what is said, this may include information of special sensitivity.",
         "Calls and messages are processed by speech recognition, language model and voice generation systems in order to conduct, transcribe and summarize the conversation.",
         "For this information, our customer is the database controller, and we hold and process it on their behalf and according to their instructions. The customer's use of the information is governed by their own privacy policy.",
@@ -260,6 +262,7 @@ const privacyEn: LegalDoc = {
             "Providing, operating and improving the service.",
             "Managing user accounts, technical support, fraud prevention and information security.",
             "Meeting legal requirements, handling requests and enforcing our [terms of use](terms).",
+            "Creating aggregated, anonymous information that does not identify anyone, such as performance and usage metrics, to improve the service.",
             "Sending operational or marketing updates in line with the law and the permissions you chose.",
           ],
         },
@@ -278,8 +281,9 @@ const privacyEn: LegalDoc = {
       id: "retention-security",
       title: "Retention and security",
       body: [
-        "We take reasonable and accepted measures to protect information, including access controls, separation of permissions, activity logging and technical safeguards.",
-        "Information is kept for as long as needed to provide the service, meet legal obligations, resolve disputes and enforce rights. Information we process for our customers is kept according to their settings and instructions.",
+        "We take reasonable and accepted measures to protect information in line with the Protection of Privacy Regulations (Data Security), including logical separation between different customers' data, encrypted communication, access controls, separation of permissions and logging of access and activity.",
+        "Access to information is limited to authorized employees who are bound by confidentiality and trained in information security.",
+        "Information is kept for as long as needed to provide the service, meet legal obligations, resolve disputes and enforce rights. Information we process for our customers is kept according to their settings and instructions, and when our engagement with the customer ends it is securely deleted, including at our sub-processors.",
       ],
     },
     {
@@ -342,7 +346,7 @@ const privacyEn: LegalDoc = {
       id: "contact",
       title: "Contact",
       body: [
-        "For privacy questions, including requests to access, correct or delete information, write to us at {{privacy contact email}} or by post to {{company registered address}}.",
+        "For privacy questions, including requests to access, correct or delete information, write to us at support@callpilot.co.il or by post to 4 Eliezer Mazal St., Rishon LeZion, Israel.",
         "Please include basic identifying details so we can handle your request securely.",
       ],
     },
@@ -360,22 +364,23 @@ const termsHe: LegalDoc = {
   },
   title: "תנאי שימוש",
   lead: "התנאים לשימוש באתר ובשירות CallPilot. כדאי לקרוא אותם לפני שמתחילים.",
-  updated: "5 בדצמבר 2026",
-  updatedIso: "2026-12-05",
+  updated: "12 בדצמבר 2026",
+  updatedIso: "2026-12-12",
   summary: [
     "המידע שאתם מזינים ונתוני הלקוחות שלכם שייכים לכם. אנחנו משתמשים בהם כדי לספק ולשפר את השירות, כמפורט במדיניות הפרטיות.",
     "אתם אחראים לקבל מהלקוחות שלכם את ההסכמות הנדרשות לפי דין, להקלטה ולפניות שיווקיות.",
     "סוכני AI עלולים לטעות. כדאי לבדוק את ההגדרות ולעקוב אחרי השיחות.",
-    "אפשר לבטל בכל עת. הביטול נכנס לתוקף בסוף תקופת החיוב.",
+    "אפשר לבטל בכל עת. הביטול נכנס לתוקף בסוף תקופת החיוב, ואין החזר על דקות.",
   ],
   sections: [
     {
       id: "acceptance",
       title: "כללי והסכמה לתנאים",
       body: [
-        "תנאים אלה הם הסכם בינכם לבין {{שם החברה בע״מ}}, ח.פ. {{מספר חברה}} (״CallPilot״ או ״אנחנו״), והם חלים על השימוש באתר ובשירות שלנו (״השירות״). השימוש באתר או בשירות מהווה הסכמה לתנאים אלה ול[מדיניות הפרטיות](privacy).",
+        "תנאים אלה הם הסכם בינכם לבין קול פיילוט, ע.מ. 214243628 (״CallPilot״ או ״אנחנו״), והם חלים על השימוש באתר ובשירות שלנו (״השירות״). השימוש באתר או בשירות מהווה הסכמה לתנאים אלה ול[מדיניות הפרטיות](privacy).",
         "השירות מיועד לעסקים ולארגונים בלבד, ואינו מיועד לשימוש אישי או ביתי. כדי להשתמש בשירות עליכם להיות בני 18 ומעלה.",
         "אם אתם משתמשים בשירות מטעם עסק או ארגון, אתם מאשרים שאתם מוסמכים להתחייב בשמו לתנאים אלה, ו״אתם״ בתנאים אלה כולל גם אותו.",
+        "אם חתמתם איתנו על הסכם התקשרות או טופס הזמנה, ההוראות שבהם גוברות על תנאים אלה במקרה של סתירה.",
         "התנאים מנוסחים בלשון רבים מטעמי נוחות ומתייחסים לכל המגדרים.",
       ],
     },
@@ -383,7 +388,7 @@ const termsHe: LegalDoc = {
       id: "the-service",
       title: "השירות",
       body: [
-        "CallPilot היא פלטפורמה לתקשורת לקוחות: סוכני AI שעונים לשיחות טלפון ולהודעות בווטסאפ וב־SMS, דשבורד לקוחות שמרכז את כל השיחות, ואוטומציות שפועלות אחרי כל שיחה.",
+        "CallPilot היא פלטפורמה לתקשורת לקוחות: סוכני AI שעונים לשיחות טלפון ומבצעים אותן ועונים להודעות בווטסאפ, הקלטה ותמלול של שיחות, דשבורד לקוחות שמרכז את כל השיחות, ואוטומציות שפועלות אחרי כל שיחה.",
         "היקף השירות, מספר המשתמשים ומכסת הדקות נקבעים לפי החבילה שבחרתם. אנחנו רשאים לשפר, לשנות או להפסיק תכונות מסוימות, ונעדכן מראש על שינוי מהותי שפוגע בשירות שקיבלתם.",
       ],
     },
@@ -408,7 +413,9 @@ const termsHe: LegalDoc = {
         {
           list: [
             "לשלוח דבר פרסומת, לרבות בהודעות SMS, בהודעות ווטסאפ או בשיחות במערכת חיוג אוטומטי, בלי הסכמה מפורשת מראש של הנמען כנדרש בסעיף 30א לחוק התקשורת (בזק ושידורים), התשמ״ב-1982.",
-            "להתחזות לאדם או לגוף אחר, להטעות, להטריד או לפגוע באחרים.",
+            "לפנות לנמענים הרשומים במאגר ״אל תתקשרו אליי״ לפי חוק הגנת הצרכן, התשמ״א-1981.",
+            "לבצע צנתוקים או שיחות הטרדה, להתחזות לאדם או לגוף אחר, להטעות, להטריד או לפגוע באחרים.",
+            "לבצע כל פעילות בלתי חוקית אחרת.",
             "להעביר תוכן בלתי חוקי, פוגעני או מפר זכויות של אחרים.",
             "לנסות לחדור למערכת, לעקוף מנגנוני אבטחה, להעתיק את השירות או לבצע בו הנדסה לאחור.",
             "להעמיס על השירות או לשבש את פעולתו התקינה.",
@@ -420,10 +427,14 @@ const termsHe: LegalDoc = {
       id: "your-customers",
       title: "האחריות שלכם כלפי הלקוחות שלכם",
       body: [
-        "אתם מחליטים אילו שיחות והודעות השירות מבצע בשמכם, ולכן אתם אחראים שהן יעמדו בדין. בין היתר, עליכם:",
+        "אתם מחליטים אילו שיחות והודעות השירות מבצע בשמכם, ולמי. לכן אתם ה״מפרסם״ לפי חוק התקשורת וחוק הגנת הצרכן, ואתם לבדכם אחראים לכל שיחה, הודעה או פנייה שנעשית דרך השירות למספרים שהעליתם, ולכך שהן יעמדו בדין. בין היתר, עליכם:",
         {
           list: [
-            "לקבל את ההסכמות הנדרשות להקלטת שיחות, לתמלול ולשמירת המידע.",
+            "להעלות לשירות רק מספרי טלפון ופרטים שהושגו כדין, ושלגביהם יש הסכמה מפורשת ומתועדת לקבלת הפניות, כנדרש בחוק.",
+            "לשמור תיעוד של ההסכמות ולהציג לנו אותו לפי בקשה. נטל ההוכחה שניתנה הסכמה מוטל עליכם.",
+            "לסנן את רשימות הפנייה שלכם מול מאגר ״אל תתקשרו אליי״ לפחות אחת ל־15 ימים. אם נציע כלי לסינון כזה, הוא כלי עזר בלבד שניתן כפי שהוא, ועליכם לוודא בעצמכם שהסינון תקין.",
+            "לאפשר בתחילת כל שיחה שמבוצעת בחיוג אוטומטי או על ידי סוכן AI דרך פשוטה ומיידית להסרה מרשימת הפנייה, כמו לחיצה על מקש, ולכבד כל בקשת הסרה מיד.",
+            "לקבל את ההסכמות הנדרשות להקלטת שיחות, לתמלול ולשמירת המידע, לפי חוק האזנת סתר, התשל״ט-1979, וחוק הגנת הפרטיות.",
             "ליידע את הלקוחות שלכם שהשיחה מוקלטת ושהם מדברים עם סוכן AI, ככל שהדין מחייב זאת.",
             "לשלוח הודעות ולבצע פניות שיווקיות רק למי שנתן לכך הסכמה, ולכבד בקשות הסרה.",
             "לעמוד במדיניות WhatsApp לעסקים, ובכלל זה לקבל הסכמה מהנמען לפני שליחת הודעות יזומות בווטסאפ.",
@@ -455,8 +466,9 @@ const termsHe: LegalDoc = {
       id: "ai-agents",
       title: "סוכני AI",
       body: [
-        "התשובות של סוכני ה־AI נוצרות באופן אוטומטי. הן עלולות להיות שגויות, חלקיות או לא מתאימות להקשר.",
-        "אתם אחראים להגדרות הסוכן, לתסריטים ולמידע שהוא מקבל. מומלץ לבדוק את הסוכן לפני הפעלה, לעקוב אחרי שיחות ולהגדיר מתי השיחה עוברת לצוות שלכם.",
+        "התשובות של סוכני ה־AI נוצרות באופן אוטומטי על ידי מודלים הסתברותיים. הן עלולות להיות שגויות, חלקיות, מוטות או לא מתאימות להקשר.",
+        "אתם אחראים להגדרות הסוכן, לתסריטים, להנחיות (Prompts) ולמידע שהוא מקבל, וכן לבדוק, לאשר ולפקח על הפלט שלו. מומלץ לבדוק את הסוכן לפני הפעלה, לעקוב אחרי שיחות ולהגדיר מתי השיחה עוברת לצוות שלכם.",
+        "ככל שהדין מתיר, איננו אחראים למצג, להבטחה או להתחייבות שסוכן AI נתן בשיחה, או לנזק שנגרם לכם או לצד שלישי בעקבותיהם.",
         "אין להסתמך על הסוכן לבדו בהחלטות בעלות השלכה משמעותית על הלקוח, כמו החלטות רפואיות, משפטיות או פיננסיות.",
       ],
     },
@@ -464,15 +476,16 @@ const termsHe: LegalDoc = {
       id: "your-data",
       title: "התוכן והמידע שלכם",
       body: [
-        "התוכן שאתם מזינים לשירות, ובכלל זה נתוני לקוחות, הקלטות, תמלולים והגדרות, נשאר שלכם.",
+        "התוכן שאתם מזינים לשירות, ובכלל זה נתוני לקוחות, תסריטים והגדרות, נשאר שלכם, וכך גם הפלט שהשירות מפיק עבורכם, כמו הקלטות, תמלולים וסיכומים.",
         "אתם מעניקים לנו רשות מוגבלת להשתמש בתוכן הזה במידה הנדרשת כדי לספק, לתחזק, לאבטח ולשפר את השירות, כמפורט ב[מדיניות הפרטיות](privacy).",
+        "מידע מצרפי ואנונימי שנוצר במהלך מתן השירות, כמו מדדי ביצוע, אינו מזהה אתכם או את הלקוחות שלכם, והוא שלנו. נשתמש בו לשיפור השירות.",
       ],
     },
     {
       id: "intellectual-property",
       title: "קניין רוחני",
       body: [
-        "השירות, האתר, הקוד, העיצוב, השם CallPilot והסימנים המסחריים שייכים לנו או לבעלי הרישיון שלנו. השימוש בשירות אינו מעביר לכם זכויות בהם, מלבד הרשות להשתמש בשירות לפי תנאים אלה.",
+        "השירות, האתר, הקוד, העיצוב, השם CallPilot והסימנים המסחריים שייכים לנו או לבעלי הרישיון שלנו. השימוש בשירות אינו מעביר לכם זכויות בהם, מלבד רישיון שימוש לפי תנאים אלה, במהלך תקופת המנוי, לצורכי העסק שלכם בלבד. הרישיון אינו בלעדי, ואי אפשר להעביר אותו או לתת רישיון משנה.",
         "אם תשלחו לנו הצעות או משוב, נוכל להשתמש בהם לשיפור השירות בלי התחייבות כלפיכם.",
       ],
     },
@@ -483,9 +496,10 @@ const termsHe: LegalDoc = {
         {
           list: [
             "המחירים נקובים בשקלים ואינם כוללים מע״מ, אלא אם צוין אחרת.",
-            "החיוב מראש, חודשי או שנתי, לפי החבילה שבחרתם. שימוש מעבר למכסה בחבילה, כמו דקות נוספות, מחויב לפי המחירון.",
+            "אתם משלמים דמי מנוי ועמלות שימוש, כמו דקות שיחה, לפי החבילה שבחרתם או טופס ההזמנה. החיוב מראש או בדיעבד, לפי מה שנקבע בחבילה או בטופס ההזמנה, בכרטיס אשראי או בהוראת קבע. שימוש מעבר למכסה בחבילה מחויב לפי המחירון.",
+            "אין החזר על דקות: דקות שלא נוצלו, בחבילה או בחבילת דקות נוספות, אינן מוחזרות ואינן מזכות בזיכוי.",
             "שינוי מחירים יחול מתקופת החיוב הבאה, לאחר הודעה מראש.",
-            "אם תשלום לא יתקבל במועד, נוכל להשעות את השירות עד להסדרתו, לאחר הודעה.",
+            "אם תשלום לא יתקבל תוך 7 ימים מהמועד שנקבע לו, נוכל להשעות או לחסום את הגישה לשירות עד להסדרתו.",
           ],
         },
       ],
@@ -494,9 +508,9 @@ const termsHe: LegalDoc = {
       id: "cancellation",
       title: "ביטול וסיום",
       body: [
-        "אפשר לבטל את המנוי בכל עת. הביטול נכנס לתוקף בסוף תקופת החיוב הנוכחית, ואין החזר על תקופה ששולמה, אלא אם הדין קובע אחרת.",
-        "אנחנו רשאים להשעות או לסיים את השירות אם תפרו תנאים אלה באופן מהותי, אם השימוש מסכן את השירות או משתמשים אחרים, או אם הדין מחייב זאת.",
-        "לאחר סיום תוכלו לבקש לייצא את המידע שלכם לפרק זמן סביר. לאחר מכן המידע יימחק בהתאם ל[מדיניות הפרטיות](privacy).",
+        "אפשר לבטל את המנוי בכל עת. הביטול נכנס לתוקף בסוף תקופת החיוב הנוכחית, ואין החזר על תקופה ששולמה או על דקות, אלא אם הדין קובע אחרת. אם חתמתם על הסכם או טופס הזמנה לתקופת מנוי מוגדרת, יחולו הוראות החידוש וההודעה שבו.",
+        "אנחנו רשאים להשעות או לסיים את השירות באופן מיידי אם תפרו תנאים אלה, אם תשלום לא יתקבל במועד, אם ייפתחו נגדכם הליכי חדלות פירעון, אם השימוש שלכם מפר את הדין, מסכן את השירות או משתמשים אחרים או חושף אותנו לסיכון משפטי או רגולטורי, או אם הדין מחייב זאת.",
+        "לאחר סיום תוכלו לבקש לייצא את המידע שלכם לפרק זמן סביר. לאחר מכן המידע יימחק באופן מאובטח, גם אצל ספקי המשנה שלנו, בהתאם ל[מדיניות הפרטיות](privacy), ולפי בקשה נאשר לכם את המחיקה בכתב.",
       ],
     },
     {
@@ -504,16 +518,26 @@ const termsHe: LegalDoc = {
       title: "זמינות השירות",
       body: [
         "אנחנו עושים מאמץ סביר שהשירות יהיה זמין ותקין, אך לא מתחייבים לזמינות רציפה וללא תקלות.",
-        "השירות נשען גם על ספקים חיצוניים, כמו ספקי טלפוניה, WhatsApp וספקי ענן. תקלה אצלם עלולה להשפיע על השירות.",
+        "השירות נשען גם על ספקים ותשתיות חיצוניים, כמו ספקי טלפוניה וסלולר, WhatsApp, רשת האינטרנט, ספקי ענן וספקי שירותי AI. איננו אחראים לתקלה, לעיכוב, לניתוק או להשבתה שנובעים מהם.",
+        "התחייבות לרמת זמינות, וזיכוי בגין אי־עמידה בה, חלות רק אם נקבעו בהסכם חתום בינינו, ובהיקף שנקבע בו.",
       ],
     },
     {
       id: "liability",
       title: "הגבלת אחריות",
       body: [
-        "השירות ניתן כפי שהוא (AS IS). ככל שהדין מתיר, לא נהיה אחראים לנזק עקיף או תוצאתי, לאובדן רווחים או לאובדן מידע.",
-        "ככל שהדין מתיר, האחריות הכוללת שלנו בקשר לשירות מוגבלת לסכום ששילמתם לנו בשנים עשר החודשים שקדמו לאירוע.",
-        "אתם מתחייבים לשפות אותנו על נזק שנגרם עקב הפרת תנאים אלה או הפרת הדין בשימוש שלכם בשירות.",
+        "השירות ניתן כפי שהוא (AS IS) ובהתאם לזמינותו (AS AVAILABLE), בלי אחריות מכללא, לרבות להתאמה למטרה מסוימת.",
+        "ככל שהדין מתיר, אנחנו, מנהלינו, עובדינו וספקינו לא נהיה אחראים לנזק עקיף, תוצאתי או מיוחד, לאובדן רווחים, הכנסות או הזדמנויות עסקיות, לפגיעה במוניטין או לאובדן מידע.",
+        "ככל שהדין מתיר, האחריות הכוללת שלנו בקשר לשירות, מכל עילה, מוגבלת לסכום ששילמתם לנו בשנים עשר החודשים שקדמו לאירוע שהוליד את התביעה.",
+        "אתם מתחייבים לשפות אותנו, את מנהלינו ואת עובדינו על כל נזק, הוצאה, קנס או עיצום כספי, לרבות שכר טרחת עורך דין סביר, שנגרמו עקב:",
+        {
+          list: [
+            "הפרת תנאים אלה, ובכלל זה ההתחייבויות שלכם לגבי הסכמות, מאגר ״אל תתקשרו אליי״ ופניות שיווקיות.",
+            "טענה של צד שלישי שהמידע, התסריטים או השימוש שלכם בשירות פוגעים בזכויות שלו, לרבות בפרטיות או בקניין רוחני.",
+            "טענה של לקוח או נמען שלכם בעקבות שיחה או הודעה שנעשו דרך השירות, לרבות בגלל פלט של סוכן AI.",
+            "הפרת דיני הגנת הפרטיות או דין אחר בשימוש שלכם בשירות.",
+          ],
+        },
       ],
     },
     {
@@ -528,7 +552,7 @@ const termsHe: LegalDoc = {
       id: "law",
       title: "דין וסמכות שיפוט",
       body: [
-        "על תנאים אלה יחולו דיני מדינת ישראל בלבד. סמכות השיפוט הבלעדית נתונה לבתי המשפט המוסמכים במחוז תל אביב-יפו.",
+        "על תנאים אלה יחולו דיני מדינת ישראל בלבד. סמכות השיפוט הבלעדית נתונה לבתי המשפט המוסמכים בעיר ראשון לציון.",
       ],
     },
     {
@@ -537,10 +561,10 @@ const termsHe: LegalDoc = {
       body: [
         {
           list: [
-            "תנאים אלה, יחד עם מדיניות הפרטיות ותנאי החבילה שבחרתם, הם ההסכם המלא בינינו בנוגע לשירות.",
+            "תנאים אלה, יחד עם מדיניות הפרטיות, תנאי החבילה שבחרתם וכל הסכם או טופס הזמנה שחתמתם עליו, הם ההסכם המלא בינינו בנוגע לשירות.",
             "אם הוראה בתנאים אלה תימצא בלתי תקפה, שאר ההוראות ימשיכו לחול.",
             "ויתור או שיהוי באכיפת זכות לא ייחשבו כוויתור עליה.",
-            "אנחנו רשאים להעביר את זכויותינו וחובותינו לפי תנאים אלה במסגרת מיזוג, רכישה או העברת הפעילות.",
+            "אינכם רשאים להעביר את זכויותיכם או חובותיכם לפי תנאים אלה בלי הסכמה מראש ובכתב מאיתנו. אנחנו רשאים להעביר את זכויותינו וחובותינו לפי תנאים אלה.",
             "התנאים מתפרסמים בעברית ובאנגלית. במקרה של סתירה ביניהם, הנוסח העברי הוא הקובע.",
           ],
         },
@@ -549,7 +573,7 @@ const termsHe: LegalDoc = {
     {
       id: "contact",
       title: "יצירת קשר",
-      body: ["לשאלות על תנאים אלה כתבו לנו לכתובת {{אימייל ליצירת קשר}} או בדואר אל {{כתובת רשומה של החברה}}."],
+      body: ["לשאלות על תנאים אלה כתבו לנו לכתובת support@callpilot.co.il או בדואר אל רחוב אליעזר מזל 4, ראשון לציון."],
     },
   ],
 };
@@ -561,29 +585,30 @@ const termsEn: LegalDoc = {
   },
   title: "Terms of use",
   lead: "The terms for using the CallPilot website and service. Worth a read before you start.",
-  updated: "December 5, 2026",
-  updatedIso: "2026-12-05",
+  updated: "December 12, 2026",
+  updatedIso: "2026-12-12",
   summary: [
     "The information you enter and your customers' data belong to you. We use them to provide and improve the service, as described in our privacy policy.",
     "You are responsible for getting your customers' consent as the law requires, for recording and for marketing.",
     "AI agents can make mistakes. Review their settings and keep an eye on conversations.",
-    "You can cancel at any time. Cancellation takes effect at the end of the billing period.",
+    "You can cancel at any time. Cancellation takes effect at the end of the billing period, and minutes are not refunded.",
   ],
   sections: [
     {
       id: "acceptance",
       title: "General and acceptance",
       body: [
-        "These terms are an agreement between you and {{Company name Ltd.}}, company number {{company number}} (“CallPilot” or “we”), and apply to your use of our website and service (the “service”). By using the website or the service, you agree to these terms and to our [privacy policy](privacy).",
+        "These terms are an agreement between you and CallPilot, business number 214243628 (“we”), and apply to your use of our website and service (the “service”). By using the website or the service, you agree to these terms and to our [privacy policy](privacy).",
         "The service is intended for businesses and organizations only, not for personal or household use. You must be 18 or older to use it.",
         "If you use the service on behalf of a business or organization, you confirm that you are authorized to bind it to these terms, and “you” in these terms includes it.",
+        "If you signed a services agreement or order form with us, its provisions prevail over these terms where the two conflict.",
       ],
     },
     {
       id: "the-service",
       title: "The service",
       body: [
-        "CallPilot is a customer communications platform: AI agents that answer phone calls and WhatsApp and SMS messages, a customer dashboard that keeps every conversation in one place, and automations that run after each conversation.",
+        "CallPilot is a customer communications platform: AI agents that answer and make phone calls and answer WhatsApp messages, call recording and transcription, a customer dashboard that keeps every conversation in one place, and automations that run after each conversation.",
         "The scope of the service, number of users and minute allowance depend on the plan you choose. We may improve, change or retire certain features, and we will tell you in advance about any material change that reduces the service you receive.",
       ],
     },
@@ -608,7 +633,9 @@ const termsEn: LegalDoc = {
         {
           list: [
             "Send advertising, including by SMS, WhatsApp or calls made with an automatic dialing system, without the recipient's prior explicit consent as required by section 30A of the Israeli Communications Law (Telecommunications and Broadcasting), 5742-1982.",
-            "Impersonate another person or entity, mislead, harass or harm others.",
+            "Contact people listed in the Israeli “Do Not Call” registry under the Consumer Protection Law, 5741-1981.",
+            "Make missed-call bait (“tzintuk”) or harassing calls, impersonate another person or entity, mislead, harass or harm others.",
+            "Carry out any other unlawful activity.",
             "Transmit unlawful or offensive content, or content that infringes the rights of others.",
             "Try to break into the system, get around security measures, copy the service or reverse engineer it.",
             "Overload the service or disrupt its normal operation.",
@@ -620,10 +647,14 @@ const termsEn: LegalDoc = {
       id: "your-customers",
       title: "Your responsibility to your customers",
       body: [
-        "You decide which calls and messages the service handles on your behalf, so you are responsible for making sure they comply with the law. Among other things, you must:",
+        "You decide which calls and messages the service handles on your behalf, and with whom. You are therefore the “advertiser” under the Communications Law and the Consumer Protection Law, and you alone are responsible for every call, message or contact made through the service to numbers you uploaded, and for making sure it complies with the law. Among other things, you must:",
         {
           list: [
-            "Get the consent required to record calls, transcribe them and keep the information.",
+            "Upload only phone numbers and details that were obtained lawfully and for which you have explicit, documented consent to be contacted, as the law requires.",
+            "Keep records of that consent and show them to us on request. The burden of proving consent is on you.",
+            "Check your contact lists against the “Do Not Call” registry at least every 15 days. If we offer a tool for this, it is an aid provided as is, and you must verify the filtering yourself.",
+            "At the start of every call made by automatic dialing or by an AI agent, give a simple, immediate way to opt out of further contact, such as pressing a key, and honour every opt-out request right away.",
+            "Get the consent required to record calls, transcribe them and keep the information, under the Wiretapping Law, 5739-1979, and privacy law.",
             "Tell your customers that the call is recorded and that they are talking to an AI agent, where the law requires it.",
             "Send marketing messages and make marketing contact only with people who agreed to it, and honour opt-out requests.",
             "Follow WhatsApp's business policies, including getting the recipient's opt-in before sending them business-initiated WhatsApp messages.",
@@ -655,8 +686,9 @@ const termsEn: LegalDoc = {
       id: "ai-agents",
       title: "AI agents",
       body: [
-        "Answers from the AI agents are generated automatically. They can be wrong, incomplete or unsuitable for the context.",
-        "You are responsible for the agent's settings, scripts and the information it is given. We recommend testing an agent before going live, monitoring conversations and setting when a conversation is handed off to your team.",
+        "Answers from the AI agents are generated automatically by probabilistic models. They can be wrong, incomplete, biased or unsuitable for the context.",
+        "You are responsible for the agent's settings, scripts, prompts and the information it is given, and for reviewing, approving and monitoring what it produces. We recommend testing an agent before going live, monitoring conversations and setting when a conversation is handed off to your team.",
+        "To the extent the law allows, we are not liable for any statement, promise or commitment an AI agent makes in a conversation, or for damage it causes you or a third party.",
         "Do not rely on the agent alone for decisions with a significant effect on a customer, such as medical, legal or financial decisions.",
       ],
     },
@@ -664,15 +696,16 @@ const termsEn: LegalDoc = {
       id: "your-data",
       title: "Your content and data",
       body: [
-        "Content you enter into the service, including customer data, recordings, transcripts and settings, remains yours.",
+        "Content you enter into the service, including customer data, scripts and settings, remains yours, and so does the output the service produces for you, such as recordings, transcripts and summaries.",
         "You give us a limited permission to use that content as needed to provide, maintain, secure and improve the service, as described in our [privacy policy](privacy).",
+        "Aggregated, anonymous information created while providing the service, such as performance metrics, does not identify you or your customers and belongs to us. We use it to improve the service.",
       ],
     },
     {
       id: "intellectual-property",
       title: "Intellectual property",
       body: [
-        "The service, website, code, design, the CallPilot name and trademarks belong to us or our licensors. Using the service does not give you any rights in them, other than permission to use the service under these terms.",
+        "The service, website, code, design, the CallPilot name and trademarks belong to us or our licensors. Using the service does not give you any rights in them, other than a licence to use the service under these terms, during your subscription and for your own business purposes only. The licence is non-exclusive, and you may not transfer or sublicense it.",
         "If you send us suggestions or feedback, we may use them to improve the service without any obligation to you.",
       ],
     },
@@ -683,9 +716,10 @@ const termsEn: LegalDoc = {
         {
           list: [
             "Prices are in Israeli shekels (₪) and exclude VAT unless stated otherwise.",
-            "Billing is in advance, monthly or annually, depending on your plan. Usage beyond your plan's allowance, such as extra minutes, is charged according to the price list.",
+            "You pay a subscription fee and usage fees, such as call minutes, according to your plan or order form. Billing is in advance or in arrears, as your plan or order form sets, by credit card or standing order. Usage beyond your plan's allowance is charged according to the price list.",
+            "Minutes are not refunded: unused minutes, whether in your plan or in an extra minute pack, are not refunded or credited.",
             "Price changes apply from the next billing period, after advance notice.",
-            "If a payment is not received on time, we may suspend the service until it is settled, after giving notice.",
+            "If a payment is more than 7 days late, we may suspend or block access to the service until it is settled.",
           ],
         },
       ],
@@ -694,9 +728,9 @@ const termsEn: LegalDoc = {
       id: "cancellation",
       title: "Cancellation and termination",
       body: [
-        "You can cancel your subscription at any time. Cancellation takes effect at the end of the current billing period, and paid periods are not refunded unless the law requires otherwise.",
-        "We may suspend or end the service if you materially breach these terms, if your use puts the service or other users at risk, or if the law requires it.",
-        "After termination you can ask to export your data for a reasonable period. After that, the data is deleted in line with our [privacy policy](privacy).",
+        "You can cancel your subscription at any time. Cancellation takes effect at the end of the current billing period, and paid periods and minutes are not refunded unless the law requires otherwise. If you signed an agreement or order form for a set subscription period, its renewal and notice terms apply.",
+        "We may suspend or end the service immediately if you breach these terms, if a payment is not made on time, if insolvency proceedings are opened against you, if your use breaks the law, puts the service or other users at risk or exposes us to legal or regulatory risk, or if the law requires it.",
+        "After termination you can ask to export your data for a reasonable period. After that, the data is securely deleted, including at our sub-processors, in line with our [privacy policy](privacy), and on request we will confirm the deletion in writing.",
       ],
     },
     {
@@ -704,16 +738,26 @@ const termsEn: LegalDoc = {
       title: "Service availability",
       body: [
         "We make reasonable efforts to keep the service available and working, but we do not promise uninterrupted or error-free operation.",
-        "The service also relies on outside providers, such as telephony carriers, WhatsApp and cloud providers. An outage on their side may affect the service.",
+        "The service also relies on outside providers and infrastructure, such as telephony and mobile carriers, WhatsApp, the internet, cloud providers and AI service providers. We are not liable for faults, delays, disconnections or outages caused by them.",
+        "A service level commitment, and any credit for missing it, applies only if set in an agreement we have signed with you, and only to the extent set there.",
       ],
     },
     {
       id: "liability",
       title: "Limitation of liability",
       body: [
-        "The service is provided as is. To the extent the law allows, we are not liable for indirect or consequential damage, loss of profits or loss of data.",
-        "To the extent the law allows, our total liability in connection with the service is limited to the amount you paid us in the twelve months before the event.",
-        "You agree to indemnify us for damage caused by your breach of these terms or of the law in your use of the service.",
+        "The service is provided as is and as available, without implied warranties, including fitness for a particular purpose.",
+        "To the extent the law allows, we, our officers, employees and suppliers are not liable for indirect, consequential or special damage, loss of profits, revenue or business opportunities, harm to reputation, or loss of data.",
+        "To the extent the law allows, our total liability in connection with the service, on any grounds, is limited to the amount you paid us in the twelve months before the event that gave rise to the claim.",
+        "You agree to indemnify us, our officers and employees for any damage, cost, fine or financial sanction, including reasonable legal fees, caused by:",
+        {
+          list: [
+            "Your breach of these terms, including your commitments on consent, the “Do Not Call” registry and marketing contact.",
+            "A third-party claim that your information, scripts or use of the service infringe their rights, including privacy or intellectual property.",
+            "A claim by your customer or a person you contacted arising from a call or message made through the service, including because of an AI agent's output.",
+            "A breach of privacy law or other law in your use of the service.",
+          ],
+        },
       ],
     },
     {
@@ -728,7 +772,7 @@ const termsEn: LegalDoc = {
       id: "law",
       title: "Governing law and jurisdiction",
       body: [
-        "These terms are governed solely by the laws of the State of Israel. The competent courts of the Tel Aviv-Jaffa district have exclusive jurisdiction.",
+        "These terms are governed solely by the laws of the State of Israel. The competent courts in the city of Rishon LeZion have exclusive jurisdiction.",
       ],
     },
     {
@@ -737,10 +781,10 @@ const termsEn: LegalDoc = {
       body: [
         {
           list: [
-            "These terms, together with our privacy policy and the terms of your plan, are the entire agreement between us regarding the service.",
+            "These terms, together with our privacy policy, the terms of your plan and any agreement or order form you signed, are the entire agreement between us regarding the service.",
             "If any provision of these terms is found invalid, the remaining provisions continue to apply.",
             "Waiving or delaying the enforcement of a right does not mean giving it up.",
-            "We may transfer our rights and obligations under these terms as part of a merger, acquisition or transfer of our business.",
+            "You may not transfer your rights or obligations under these terms without our prior written consent. We may transfer our rights and obligations under these terms.",
             "These terms are published in Hebrew and English. If the two differ, the Hebrew version prevails.",
           ],
         },
@@ -749,7 +793,7 @@ const termsEn: LegalDoc = {
     {
       id: "contact",
       title: "Contact",
-      body: ["For questions about these terms, write to us at {{contact email}} or by post to {{company registered address}}."],
+      body: ["For questions about these terms, write to us at support@callpilot.co.il or by post to 4 Eliezer Mazal St., Rishon LeZion, Israel."],
     },
   ],
 };
