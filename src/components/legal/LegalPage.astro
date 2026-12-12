@@ -18,14 +18,14 @@ const { locale, slug } = Astro.props;
 const doc = legal[slug][locale];
 const ui = legalUi[locale];
 const t = home[locale];
-const slugs: LegalSlug[] = ["privacy", "terms"];
+const slugs: LegalSlug[] = ["privacy", "terms", "accessibility"];
 const pad = (n: number) => String(n).padStart(2, "0");
 
 // Splits text into plain runs, links to the other legal page ([label](terms)) and placeholders ({{...}}).
 type Run = { text: string } | { label: string; href: string } | { todo: string };
 const inline = (text: string): Run[] =>
-  text.split(/(\[[^\]]+\]\((?:privacy|terms)\)|\{\{[^}]+\}\})/).map((part) => {
-    const link = part.match(/^\[([^\]]+)\]\((privacy|terms)\)$/);
+  text.split(/(\[[^\]]+\]\((?:privacy|terms|accessibility)\)|\{\{[^}]+\}\})/).map((part) => {
+    const link = part.match(/^\[([^\]]+)\]\((privacy|terms|accessibility)\)$/);
     if (link) return { label: link[1], href: getRelativeLocaleUrl(locale, link[2]) };
     const todo = part.match(/^\{\{([^}]+)\}\}$/);
     if (todo) return { todo: todo[1] };

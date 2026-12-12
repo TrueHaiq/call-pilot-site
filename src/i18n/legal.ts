@@ -1,9 +1,9 @@
 import type { Locale } from "./ui";
 
 /**
- * Legal documents (privacy policy, terms of use), one entry per locale.
+ * Legal documents (privacy policy, terms of use, accessibility statement), one entry per locale.
  * A body block is a paragraph or a bullet list. Inside text:
- * - [label](privacy) or [label](terms) links to the other legal page in the same locale;
+ * - [label](privacy), [label](terms) or [label](accessibility) links to another legal page in the same locale;
  * - {{...}} is a placeholder for a company detail still to fill in. It renders highlighted
  *   so it can't ship unnoticed: search this file for "{{" before launch.
  */
@@ -23,12 +23,12 @@ export interface LegalDoc {
   summary: string[];
   sections: LegalSection[];
 }
-export type LegalSlug = "privacy" | "terms";
+export type LegalSlug = "privacy" | "terms" | "accessibility";
 
 export const legalUi = {
   he: {
     docsLabel: "מסמכים משפטיים",
-    tabs: { privacy: "מדיניות פרטיות", terms: "תנאי שימוש" },
+    tabs: { privacy: "מדיניות פרטיות", terms: "תנאי שימוש", accessibility: "הצהרת נגישות" },
     updated: "עודכן לאחרונה",
     toc: "בעמוד זה",
     summary: "בקצרה",
@@ -39,7 +39,7 @@ export const legalUi = {
   },
   en: {
     docsLabel: "Legal documents",
-    tabs: { privacy: "Privacy policy", terms: "Terms of use" },
+    tabs: { privacy: "Privacy policy", terms: "Terms of use", accessibility: "Accessibility" },
     updated: "Last updated",
     toc: "On this page",
     summary: "In short",
@@ -798,7 +798,185 @@ const termsEn: LegalDoc = {
   ],
 };
 
+/* ------------------------------------------------------------------ */
+/* Accessibility statement (Equal Rights for Persons with Disabilities */
+/* (Service Accessibility Adjustments) Regulations, 2013, reg. 35).    */
+/* Known limitations come from an axe audit of the site, 12 Dec 2026:  */
+/* keep them in step with the site, and remove each one once fixed.    */
+/* ------------------------------------------------------------------ */
+
+const accessibilityHe: LegalDoc = {
+  meta: {
+    title: "הצהרת נגישות | CallPilot",
+    description: "מה עשינו כדי שאתר CallPilot יהיה נגיש, מה עדיין לא נגיש, ואיך לפנות אלינו בנושא נגישות.",
+  },
+  title: "הצהרת נגישות",
+  lead: "מה עשינו כדי שהאתר יהיה נגיש, מה עדיין לא, ואיך לפנות אלינו.",
+  updated: "12 בדצמבר 2026",
+  updatedIso: "2026-12-12",
+  summary: [
+    "אנחנו רוצים שכל אחד יוכל להשתמש באתר, כולל אנשים עם מוגבלות.",
+    "אנחנו פועלים להתאים את האתר לתקן הישראלי 5568 ברמה AA. כרגע האתר עומד בו באופן חלקי, ופירטנו למטה מה עוד לא נגיש.",
+    "נתקלתם בבעיה? כתבו לנו לכתובת support@callpilot.co.il ונטפל בה.",
+  ],
+  sections: [
+    {
+      id: "general",
+      title: "כללי",
+      body: [
+        "הצהרה זו חלה על אתר CallPilot, שמציג את השירות שלנו, ובו גם [מדיניות הפרטיות](privacy) ו[תנאי השימוש](terms).",
+        "ההצהרה נכתבה לפי חוק שוויון זכויות לאנשים עם מוגבלות, התשנ״ח-1998, ותקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג-2013.",
+        "ההצהרה מתפרסמת בעברית ובאנגלית. במקרה של סתירה ביניהן, הנוסח העברי הוא הקובע.",
+      ],
+    },
+    {
+      id: "standard",
+      title: "רמת הנגישות",
+      body: [
+        "אנחנו פועלים להתאים את האתר לתקן הישראלי ת״י 5568, שמבוסס על הנחיות WCAG 2.0, ברמה AA.",
+        "נכון למועד העדכון שלמעלה, האתר עומד בתקן באופן חלקי. ההתאמה נבדקה בכלי בדיקה אוטומטי ובניווט במקלדת, במסך מחשב ובמסך טלפון.",
+      ],
+    },
+    {
+      id: "what-we-did",
+      title: "מה עשינו",
+      body: [
+        {
+          list: [
+            "האתר זמין בעברית ובאנגלית, וכל דף מוגדר בשפה ובכיוון הקריאה הנכונים, כדי שקוראי מסך יקראו אותו נכון.",
+            "הדפים בנויים במבנה ברור של כותרות ואזורים, כך שאפשר לדלג בין חלקי הדף בעזרת טכנולוגיה מסייעת.",
+            "אפשר לנווט באתר במקלדת, והרכיב שנמצא בפוקוס מסומן במסגרת בולטת.",
+            "לתמונות ולאיורים שיש בהם מידע יש תיאור טקסטואלי. איורים שהם קישוט בלבד מוסתרים מקוראי מסך.",
+            "מי שהגדיר במכשיר הפחתת תנועה יקבל את האתר בלי אנימציות.",
+            "האתר מותאם לגדלי מסך שונים, מטלפון ועד מחשב.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "known-limitations",
+      title: "מה עדיין לא נגיש",
+      body: [
+        "אלה הבעיות שאנחנו מכירים, ואנחנו עובדים על תיקונן:",
+        {
+          list: [
+            "בחלק מהטקסטים המשניים, למשל בהדמיות של המוצר, בשורת החיבורים ובתוכן העניינים של המסמכים המשפטיים, הניגודיות בין הטקסט לרקע נמוכה מהנדרש.",
+            "אין עדיין קישור ״דילוג לתוכן״ בראש הדף.",
+            "במשפט המונפש בעמוד הבית, ובאזורים בודדים בדפים, הסימון לקוראי מסך עדיין לא תקין לגמרי.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "physical",
+      title: "נגישות פיזית",
+      body: ["השירות שלנו ניתן באינטרנט ובטלפון, ואין לנו משרד שמקבל קהל."],
+    },
+    {
+      id: "contact",
+      title: "פניות בנושא נגישות",
+      body: [
+        "נתקלתם בבעיית נגישות באתר, או שיש לכם הצעה לשיפור? נשמח לשמוע. כדי שנוכל לטפל בפנייה, כדאי לציין באיזה דף הייתה הבעיה, מה ניסיתם לעשות, ובאיזה דפדפן ובאיזו טכנולוגיה מסייעת השתמשתם.",
+        {
+          list: [
+            "רכז/ת הנגישות: {{שם רכז/ת הנגישות}}",
+            "טלפון: {{טלפון לפניות נגישות}}",
+            "אימייל: support@callpilot.co.il",
+            "דואר: רחוב אליעזר מזל 4, ראשון לציון",
+          ],
+        },
+      ],
+    },
+  ],
+};
+
+const accessibilityEn: LegalDoc = {
+  meta: {
+    title: "Accessibility statement | CallPilot",
+    description: "What we've done to make the CallPilot website accessible, what isn't accessible yet, and how to reach us about accessibility.",
+  },
+  title: "Accessibility statement",
+  lead: "What we've done to make the site accessible, what isn't yet, and how to reach us.",
+  updated: "December 12, 2026",
+  updatedIso: "2026-12-12",
+  summary: [
+    "We want everyone to be able to use this site, including people with disabilities.",
+    "We're working to bring the site in line with Israeli Standard 5568 at level AA. Right now it partly conforms, and we list below what isn't accessible yet.",
+    "Run into a problem? Write to us at support@callpilot.co.il and we'll deal with it.",
+  ],
+  sections: [
+    {
+      id: "general",
+      title: "General",
+      body: [
+        "This statement covers the CallPilot website, which presents our service, including the [privacy policy](privacy) and the [terms of use](terms).",
+        "It follows the Israeli Equal Rights for Persons with Disabilities Law, 5758-1998, and the Equal Rights for Persons with Disabilities (Service Accessibility Adjustments) Regulations, 5773-2013.",
+        "This statement is published in Hebrew and English. If they differ, the Hebrew version applies.",
+      ],
+    },
+    {
+      id: "standard",
+      title: "Conformance level",
+      body: [
+        "We're working to bring the site in line with Israeli Standard IS 5568, which is based on WCAG 2.0, at level AA.",
+        "As of the date above, the site partly conforms. We checked it with an automated testing tool and by navigating it with a keyboard, on desktop and phone screens.",
+      ],
+    },
+    {
+      id: "what-we-did",
+      title: "What we've done",
+      body: [
+        {
+          list: [
+            "The site is available in Hebrew and English, and every page declares its language and reading direction so screen readers read it correctly.",
+            "Pages use a clear structure of headings and regions, so assistive technology can move between parts of a page.",
+            "You can navigate the site with a keyboard, and the element in focus has a clear outline.",
+            "Images and illustrations that carry information have a text alternative. Purely decorative ones are hidden from screen readers.",
+            "If your device is set to reduce motion, the site turns its animations off.",
+            "The site adapts to screen sizes from phones to desktops.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "known-limitations",
+      title: "What isn't accessible yet",
+      body: [
+        "These are the problems we know about, and we're working on them:",
+        {
+          list: [
+            "Some secondary text, for example in the product illustrations, the integrations row and the contents list of the legal documents, has lower contrast against its background than required.",
+            "There's no “skip to content” link at the top of the page yet.",
+            "The animated sentence on the home page, and a few regions on the pages, aren't yet fully marked up for screen readers.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "physical",
+      title: "Physical accessibility",
+      body: ["Our service is provided online and by phone. We don't have an office that receives the public."],
+    },
+    {
+      id: "contact",
+      title: "Accessibility contact",
+      body: [
+        "Found an accessibility problem on the site, or have a suggestion? We'd like to hear it. To help us deal with it, tell us which page it was on, what you were trying to do, and which browser and assistive technology you used.",
+        {
+          list: [
+            "Accessibility coordinator: {{accessibility coordinator name}}",
+            "Phone: {{accessibility contact phone}}",
+            "Email: support@callpilot.co.il",
+            "Post: 4 Eliezer Mazal St., Rishon LeZion, Israel",
+          ],
+        },
+      ],
+    },
+  ],
+};
+
 export const legal: Record<LegalSlug, Record<Locale, LegalDoc>> = {
   privacy: { he: privacyHe, en: privacyEn },
   terms: { he: termsHe, en: termsEn },
+  accessibility: { he: accessibilityHe, en: accessibilityEn },
 };

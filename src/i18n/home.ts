@@ -288,7 +288,7 @@ const he = {
         title: "משפטי",
         links: [
           { label: "מדיניות פרטיות", href: "privacy" },
-          { label: "הצהרת נגישות", href: null },
+          { label: "הצהרת נגישות", href: "accessibility" },
           { label: "תנאי שימוש", href: "terms" },
           { label: "מדיניות עוגיות", href: "privacy#cookies" },
         ],
@@ -587,7 +587,7 @@ const en: HomeContent = {
         title: "Legal",
         links: [
           { label: "Privacy policy", href: "privacy" },
-          { label: "Accessibility statement", href: null },
+          { label: "Accessibility statement", href: "accessibility" },
           { label: "Terms of use", href: "terms" },
           { label: "Cookie policy", href: "privacy#cookies" },
         ],
