@@ -63,7 +63,7 @@ const he = {
       text: "מטופלת קיימת, ביקשה תור לבדיקה תקופתית. ביקשה תזכורת יום לפני.",
       tags: ["תור נקבע", "בדיקה תקופתית"],
     },
-    crm: { title: "כרטיס הלקוח עודכן", meta: "Fireberry, לפני רגע", fields: ["טלפון", "תור", "סיכום"] },
+    crm: { title: "כרטיס הלקוח עודכן", meta: "CallPilot, לפני רגע", fields: ["טלפון", "תור", "סיכום"] },
   },
   statement: {
     // Text and channel icons in reading order; icons sit between the words (Figma "Statement").
@@ -77,7 +77,7 @@ const he = {
       { br: true },
       "מסכם כל שיחה",
       { icon: "sparkle" },
-      "ומעדכן את המערכת",
+      "ומעדכן את כרטיס הלקוח",
       { icon: "database" },
       { br: true },
       "והצוות שלכם מטפל רק במה שצריך אדם.",
@@ -85,7 +85,7 @@ const he = {
   },
   works: {
     label: "מתחבר למערכות שאתם כבר עובדים איתן",
-    names: ["Fireberry", "Priority", "monday.com", "Google Calendar", "Outlook", "WhatsApp"],
+    names: ["WhatsApp", "Facebook Lead Ads", "Google Calendar", "Cal.com", "Webhooks", "MCP"],
   },
   features: {
     title: ["סוכן אחד לכל ערוץ.", "מקום אחד לכל לקוח."],
@@ -127,9 +127,9 @@ const he = {
     },
     israel: {
       title: "בנוי לישראל",
-      desc: "מספרים ישראליים, מחירים בשקלים וצוות שמדבר עברית. פרטיות לפי החוק הישראלי.",
+      desc: "מספר ישראלי, מחירים בשקלים וצוות שמדבר עברית. פרטיות לפי החוק הישראלי.",
       numberLabel: "המספר החדש שלכם",
-      number: "03-7654321",
+      number: "050-1234567",
       status: "פעיל ומקבל שיחות",
       chips: ["פרטיות לפי החוק", "חשבונית מס", "מחירים בש״ח", "תמיכה בעברית"],
     },
@@ -154,15 +154,11 @@ const he = {
     steps: {
       number: {
         title: "מקבלים מספר",
-        desc: "בוחרים מספר ישראלי, והוא מוכן לקבל שיחות.",
-        pick: "בחרו מספר",
-        available: "3 זמינים",
-        selected: "נבחר",
-        options: [
-          { number: "03-7654321", area: "תל אביב" },
-          { number: "02-6543210", area: "ירושלים" },
-          { number: "04-8765432", area: "חיפה" },
-        ],
+        desc: "מספר נייד ישראלי משלכם, מוכן לקבל שיחות מהיום הראשון.",
+        pick: "המספר שלכם",
+        available: "מוכן",
+        selected: "פעיל",
+        options: [{ number: "050-1234567", area: "נייד" }],
         forward: "יש לכם כבר מספר? אפשר להפנות אותו.",
       },
       build: {
@@ -255,7 +251,7 @@ const he = {
       },
       {
         q: "אפשר לחבר את זה למערכות שלנו?",
-        a: "כן. יש חיבור ל־Fireberry, ‏Priority ו־monday.com וליומני Google ו־Outlook. כל שיחה נשמרת גם בדשבורד הלקוחות.",
+        a: "כן. יש חיבור לווטסאפ, ללידים מפייסבוק ומהאתר, ליומני Google ו־Cal.com, ו־Webhooks לכל מערכת אחרת. כל שיחה נשמרת גם בדשבורד הלקוחות.",
       },
       {
         q: "איך נשמר המידע של הלקוחות שלנו?",
@@ -312,7 +308,7 @@ const en: HomeContent = {
   meta: {
     title: "CallPilot | Smart customer communication, built for Israel",
     description:
-      "AI agents that answer calls and messages in real Hebrew, and keep every customer and conversation in one place. Israeli numbers, shekel pricing, Hebrew-speaking support.",
+      "AI agents that answer calls and messages in real Hebrew, and keep every customer and conversation in one place. An Israeli number, shekel pricing, Hebrew-speaking support.",
   },
   nav: {
     label: "Main",
@@ -368,7 +364,7 @@ const en: HomeContent = {
       text: "Returning patient, asked for a routine check-up. Wants a reminder the day before.",
       tags: ["Booked", "Routine check-up"],
     },
-    crm: { title: "Customer record updated", meta: "Fireberry, just now", fields: ["Phone", "Booking", "Summary"] },
+    crm: { title: "Customer record updated", meta: "CallPilot, just now", fields: ["Phone", "Booking", "Summary"] },
   },
   statement: {
     parts: [
@@ -381,7 +377,7 @@ const en: HomeContent = {
       { br: true },
       "sums up each call",
       { icon: "sparkle" },
-      "and updates your CRM",
+      "and updates the customer record",
       { icon: "database" },
       { br: true },
       "so your team only handles what needs a person.",
@@ -389,7 +385,7 @@ const en: HomeContent = {
   },
   works: {
     label: "Works with the tools you already use",
-    names: ["Fireberry", "Priority", "monday.com", "Google Calendar", "Outlook", "WhatsApp"],
+    names: ["WhatsApp", "Facebook Lead Ads", "Google Calendar", "Cal.com", "Webhooks", "MCP"],
   },
   features: {
     title: ["One agent on every channel.", "One place for every customer."],
@@ -408,7 +404,7 @@ const en: HomeContent = {
     },
     timeline: {
       title: "Every conversation in one place",
-      desc: "Calls, WhatsApp and SMS on one timeline per customer, with a summary for every call.",
+      desc: "Calls, WhatsApp and messages on one timeline per customer, with a summary for every call.",
       customer: { initials: "DL", name: "Dana Levi", meta: "Returning customer, 4 calls" },
       events: [
         { tone: "blue", title: "Incoming call", meta: "Service booked", time: "6 min ago" },
@@ -431,9 +427,9 @@ const en: HomeContent = {
     },
     israel: {
       title: "Built for Israel",
-      desc: "Israeli numbers, shekel pricing and a Hebrew-speaking team. Privacy under Israeli law.",
+      desc: "An Israeli number, shekel pricing and a Hebrew-speaking team. Privacy under Israeli law.",
       numberLabel: "Your new number",
-      number: "03-7654321",
+      number: "050-1234567",
       status: "Live and taking calls",
       chips: ["Israeli privacy law", "Tax invoices", "Prices in ₪", "Hebrew support"],
     },
@@ -458,15 +454,11 @@ const en: HomeContent = {
     steps: {
       number: {
         title: "Get a number",
-        desc: "Pick an Israeli number and it's ready to take calls.",
-        pick: "Choose a number",
-        available: "3 available",
-        selected: "Selected",
-        options: [
-          { number: "03-7654321", area: "Tel Aviv" },
-          { number: "02-6543210", area: "Jerusalem" },
-          { number: "04-8765432", area: "Haifa" },
-        ],
+        desc: "Your own Israeli mobile number, ready to take calls from day one.",
+        pick: "Your number",
+        available: "Ready",
+        selected: "Live",
+        options: [{ number: "050-1234567", area: "Mobile" }],
         forward: "Already have a number? You can forward it.",
       },
       build: {
@@ -559,7 +551,7 @@ const en: HomeContent = {
       },
       {
         q: "Can it connect to our systems?",
-        a: "Yes. It connects to Fireberry, Priority and monday.com, and to Google and Outlook calendars. Every call is also kept in the customer dashboard.",
+        a: "Yes. It connects to WhatsApp, to leads from Facebook and your website, to Google and Cal.com calendars, and to any other system through webhooks. Every call is also kept in the customer dashboard.",
       },
       {
         q: "How is our customers' data handled?",
@@ -580,7 +572,7 @@ const en: HomeContent = {
         title: "Product",
         links: [
           { label: "AI voice agents", href: "#features" },
-          { label: "WhatsApp and SMS", href: "#features" },
+          { label: "WhatsApp and messages", href: "#features" },
           { label: "Customer dashboard", href: "#features" },
           { label: "Automations", href: "#features" },
         ],
