@@ -9,7 +9,6 @@ import Inline from "./Inline.astro";
 import { home } from "../../i18n/home";
 import { legal, legalUi, type LegalSlug } from "../../i18n/legal";
 import type { Locale } from "../../i18n/ui";
-import { siteHref } from "../../i18n/links";
 
 interface Props {
   locale: Locale;
@@ -117,7 +116,7 @@ const inline = (text: string): Run[] =>
           <div class="mt-10 rounded-[22px] bg-tint p-5">
             <p class="text-[15px] font-medium text-ink">{ui.questions}</p>
             <p class="mt-1 text-[14px] leading-[1.5] text-ink-muted">{ui.questionsSub}</p>
-            <a href={siteHref(locale, "#demo", false)} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-2.5 text-[14px] font-medium text-white">{ui.contact}</a>
+            <a href={"mailto:support@callpilot.co.il"} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-2.5 text-[14px] font-medium text-white">{ui.contact}</a>
           </div>
         </div>
       </aside>
@@ -167,7 +166,7 @@ const inline = (text: string): Run[] =>
         <div class="mt-14 rounded-[22px] bg-tint p-5 lg:hidden">
           <p class="text-[15px] font-medium text-ink">{ui.questions}</p>
           <p class="mt-1 text-[14px] leading-[1.5] text-ink-muted">{ui.questionsSub}</p>
-          <a href={siteHref(locale, "#demo", false)} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-3 text-[15px] font-medium text-white">{ui.contact}</a>
+          <a href={"mailto:support@callpilot.co.il"} class="btn btn-ink mt-4 inline-block rounded-full bg-ink px-5 py-3 text-[15px] font-medium text-white">{ui.contact}</a>
         </div>
       </article>
     </div>

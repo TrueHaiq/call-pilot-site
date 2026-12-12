@@ -42,7 +42,7 @@ The aviation idea is a quiet undercurrent, not a theme. No cockpit graphics, pla
 
 These follow the Hebrew copy rules in DESIGN_PRINCIPLES §8:
 
-- Address readers in the plural ("אתם", "התחילו", "תאמו הדגמה").
+- Address readers in the plural ("אתם", "התחילו", "כתבו לנו").
 - Use spoken, professional Hebrew: what a sharp Israeli ops manager says, not a translated brochure.
 - Use loanwords customers actually use (AI, CRM, דשבורד). Don't force rare coinages.
 - Write the Hebrew first. The English is adapted from the idea, never translated line by line.
@@ -51,7 +51,7 @@ These follow the Hebrew copy rules in DESIGN_PRINCIPLES §8:
 | --- | --- |
 | הפתרון המהפכני מבוסס הבינה המלאכותית לשירות לקוחות! | סוכני AI שעונים ללקוחות שלכם בטלפון ובווטסאפ, בעברית. |
 | אנו מתחייבים לחוויית לקוח חלקה | כל שיחה נרשמת, מסוכמת ומגיעה לאדם הנכון. |
-| הצטרפו למהפכה | תאמו הדגמה |
+| הצטרפו למהפכה | התחברות |
 | מערכת חכמה שמחליפה את המוקד | הסוכן מטפל בשגרה. הצוות שלכם מטפל במה שצריך אדם. |
 
 ### English (secondary)
@@ -66,7 +66,7 @@ Same voice: calm, specific, sentence case. Use British or American spelling cons
 | conversation / שיחה | interaction, touchpoint |
 | customer / לקוח | user (for the end customer), contact |
 | hand off to your team / מעביר לצוות | escalate (internal jargon) |
-| book a demo / תאמו הדגמה | request a consultation, contact sales |
+| log in / התחברות (the site's primary CTA) | sign in / כניסה, mixing the two |
 
 ## 4. Naming
 

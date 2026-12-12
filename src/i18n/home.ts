@@ -17,7 +17,7 @@ const he = {
       { label: "מחירים", href: "#pricing" },
       { label: "שאלות נפוצות", href: "#faq" },
     ],
-    cta: "תאמו הדגמה",
+    cta: "התחברות",
     menu: "תפריט",
     close: "סגירה",
     home: "CallPilot, לעמוד הבית",
@@ -27,7 +27,7 @@ const he = {
     badge: "סוכני AI עכשיו גם בווטסאפ",
     title: ["תקשורת לקוחות חכמה,", "שנבנתה לישראל."],
     sub: "סוכני AI שעונים לשיחות ולהודעות בעברית אמיתית, ומרכזים כל לקוח וכל שיחה במקום אחד.",
-    primary: "תאמו הדגמה",
+    primary: "התחברות",
     secondary: "לצפייה במחירים",
     productLabel: "תצוגה של דשבורד CallPilot",
   },
@@ -199,7 +199,7 @@ const he = {
         desc: "לעסק שרוצה שכל שיחה תיענה, מהיום הראשון.",
         price: "₪199",
         usage: "250 דקות סוכן בחודש",
-        cta: "תאמו הדגמה",
+        cta: "התחברות",
         intro: "",
         features: ["ניהול לידים ולקוחות", "חיבור לפייסבוק לידים ולאתר", "קו טלפון לנציג אנושי", "ניהול יומנים", "עד 3 אוטומציות", "שיחת AI אחת במקביל"],
         highlight: false,
@@ -210,7 +210,7 @@ const he = {
         desc: "לצוותים שמחברים את הסוכן למערכות שלהם.",
         price: "₪499",
         usage: "650 דקות סוכן בחודש",
-        cta: "תאמו הדגמה",
+        cta: "התחברות",
         intro: "הכול בהתחלה, ועוד:",
         features: ["אינטגרציה לווטסאפ", "3 שיחות AI במקביל", "בונוס הצטרפות: ₪120 במודלי AI"],
         highlight: true,
@@ -221,7 +221,7 @@ const he = {
         desc: "לעסקים עם נפח שיחות גבוה, מרכזייה ושלוחות.",
         price: "בהתאמה",
         usage: "לפי היקף ודרישות",
-        cta: "דברו איתנו",
+        cta: "התחברות",
         intro: "הכול בצמיחה, ועוד:",
         features: ["חיבור דרך MCP", "מרכזייה פרטית ושלוחות", "5 שיחות AI במקביל ומעלה", "1,700 דקות סוכן בחודש ומעלה"],
         highlight: false,
@@ -230,8 +230,8 @@ const he = {
   },
   faq: {
     title: "שאלות נפוצות",
-    sub: "לא מצאתם תשובה? בהדגמה נענה על הכול, עם הסוכן מול העיניים.",
-    cta: "תאמו הדגמה",
+    sub: "כל מה שכדאי לדעת לפני שמתחילים.",
+    cta: "התחברות",
     items: [
       {
         q: "מה קורה כשהסוכן לא יודע את התשובה?",
@@ -239,7 +239,7 @@ const he = {
       },
       {
         q: "הסוכן באמת מבין עברית?",
-        a: "כן. הוא נבנה ונבדק על שיחות אמיתיות בעברית: סלנג, שמות, כתובות, קטיעות ומעבר לאנגלית באמצע משפט. בהדגמה תשמעו אותו בעצמכם.",
+        a: "כן. הוא נבנה ונבדק על שיחות אמיתיות בעברית: סלנג, שמות, כתובות, קטיעות ומעבר לאנגלית באמצע משפט.",
       },
       {
         q: "צריך להחליף את מערכת הטלפוניה?",
@@ -262,8 +262,8 @@ const he = {
   },
   final: {
     title: ["נבנה איתכם", "את הסוכן הראשון."],
-    sub: "בהדגמה נבנה סוכן על השאלות האמיתיות של הלקוחות שלכם, בעברית.",
-    primary: "תאמו הדגמה",
+    sub: "על השאלות האמיתיות של הלקוחות שלכם, בעברית. אתם מאשרים כל תשובה לפני שהוא עולה לאוויר.",
+    primary: "התחברות",
     secondary: "לצפייה במחירים",
   },
   footer: {
@@ -280,8 +280,7 @@ const he = {
       {
         title: "חברה",
         links: [
-          { label: "אודות", href: null },
-          { label: "צרו קשר", href: "#demo" },
+          { label: "צרו קשר", href: "mailto:support@callpilot.co.il" },
           { label: "מחירים", href: "#pricing" },
         ],
       },
@@ -318,7 +317,7 @@ const en: HomeContent = {
       { label: "Pricing", href: "#pricing" },
       { label: "FAQ", href: "#faq" },
     ],
-    cta: "Book a demo",
+    cta: "Log in",
     menu: "Menu",
     close: "Close",
     home: "CallPilot home",
@@ -328,7 +327,7 @@ const en: HomeContent = {
     badge: "AI agents now on WhatsApp",
     title: ["Smart customer communication,", "built for Israel."],
     sub: "AI agents answer calls and messages in real Hebrew, and bring every customer and conversation into one place.",
-    primary: "Book a demo",
+    primary: "Log in",
     secondary: "See pricing",
     productLabel: "Preview of the CallPilot dashboard",
   },
@@ -499,7 +498,7 @@ const en: HomeContent = {
         desc: "For a business that wants every call answered, from day one.",
         price: "₪199",
         usage: "250 agent minutes a month",
-        cta: "Book a demo",
+        cta: "Log in",
         intro: "",
         features: ["Lead and customer management", "Facebook Lead Ads and website connection", "Phone line for a human rep", "Calendar management", "Up to 3 automations", "One AI call at a time"],
         highlight: false,
@@ -510,7 +509,7 @@ const en: HomeContent = {
         desc: "For teams connecting the agent to their systems.",
         price: "₪499",
         usage: "650 agent minutes a month",
-        cta: "Book a demo",
+        cta: "Log in",
         intro: "Everything in Starter, plus:",
         features: ["WhatsApp integration", "3 AI calls at a time", "Joining bonus: ₪120 in AI models"],
         highlight: true,
@@ -521,7 +520,7 @@ const en: HomeContent = {
         desc: "For businesses with high call volume, a phone system and extensions.",
         price: "Custom",
         usage: "Based on volume and requirements",
-        cta: "Talk to us",
+        cta: "Log in",
         intro: "Everything in Growth, plus:",
         features: ["Connect through MCP", "Private phone system and extensions", "5+ AI calls at a time", "1,700+ agent minutes a month"],
         highlight: false,
@@ -530,8 +529,8 @@ const en: HomeContent = {
   },
   faq: {
     title: "Questions",
-    sub: "Didn't find your answer? We'll cover everything in the demo, with the agent in front of you.",
-    cta: "Book a demo",
+    sub: "Everything worth knowing before you start.",
+    cta: "Log in",
     items: [
       {
         q: "What happens when the agent doesn't know the answer?",
@@ -539,7 +538,7 @@ const en: HomeContent = {
       },
       {
         q: "Does the agent really understand Hebrew?",
-        a: "Yes. It's built and tested on real Hebrew calls: slang, names, addresses, interruptions and switching to English mid-sentence. You'll hear it yourself in the demo.",
+        a: "Yes. It's built and tested on real Hebrew calls: slang, names, addresses, interruptions and switching to English mid-sentence.",
       },
       {
         q: "Do we need to replace our phone system?",
@@ -562,8 +561,8 @@ const en: HomeContent = {
   },
   final: {
     title: ["We'll build your", "first agent with you."],
-    sub: "In the demo we build an agent on your customers' real questions, in Hebrew.",
-    primary: "Book a demo",
+    sub: "Built on your customers' real questions, in Hebrew. You approve every answer before it goes live.",
+    primary: "Log in",
     secondary: "See pricing",
   },
   footer: {
@@ -580,8 +579,7 @@ const en: HomeContent = {
       {
         title: "Company",
         links: [
-          { label: "About", href: null },
-          { label: "Contact", href: "#demo" },
+          { label: "Contact", href: "mailto:support@callpilot.co.il" },
           { label: "Pricing", href: "#pricing" },
         ],
       },

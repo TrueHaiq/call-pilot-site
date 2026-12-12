@@ -138,7 +138,7 @@ There's no customer proof yet, so the page design keeps **slots** for it and nev
   | ארגונים | חבילת עסקים | ₪850 in the quote; shown on the site as "בהתאמה" (custom) | 1,700 | 5 | MCP, private phone system (PBX), ringtone and extensions; joining bonus ₪180 |
 
   Extra AI minutes, one-time packs that don't expire (no refund for unused minutes): 100 for ₪99, 400 for ₪199 (most popular), 1,000 for ₪419. Optional one-time setup fee (agent, script and custom integrations), price per quote; everything can also be done in-app with the video guides. Minute packs and setup are not on the site yet.
-- **Primary CTA:** "Book a demo" (קביעת הדגמה / תאמו הדגמה, wording to finalize). The demo promise: we build your first agent with you, in Hebrew.
+- **Primary CTA:** "התחברות" / "Log in", linking to the app at https://app.callpilot.co.il. Every primary button on the site (header, hero, pricing cards, FAQ, closing section) uses it. Copy around it doesn't promise a demo; the promise stays: we build your first agent with you, in Hebrew, and you approve every answer before it goes live.
 - **Secondary CTA (for now):** "See pricing". Later: "Hear a call" once recordings or a demo number exist.
 - **Lead form:** marketing consent as a separate, unticked checkbox (spam law).
 

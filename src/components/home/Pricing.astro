@@ -1,4 +1,5 @@
 ---
+import { APP_URL } from "../../i18n/links";
 // Three plans side by side on desktop; on small screens a switcher shows one plan at a time.
 import type { HomeContent } from "../../i18n/home";
 import Icon from "./Icon.astro";
@@ -56,7 +57,7 @@ const { t } = Astro.props;
         </div>
 
         <a
-          href="#demo"
+          href={APP_URL}
           class:list={[
             "btn mt-5 block rounded-full py-3.5 text-center text-[16px] font-medium lg:mt-6",
             p.highlight ? "btn-light bg-white text-ink" : "btn-ink bg-ink text-white",
