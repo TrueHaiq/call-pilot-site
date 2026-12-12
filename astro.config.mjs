@@ -6,8 +6,8 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  // Live URL (Cloudflare). Replace with the custom domain once it is connected.
-  site: 'https://call-pilot-site.tomerhaik3.workers.dev',
+  // Live URL (Cloudflare, company account).
+  site: 'https://landing.callpilot.co.il',
 
   i18n: {
     defaultLocale: 'he',
