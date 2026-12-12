@@ -40,7 +40,7 @@ const he = {
     kpis: [
       { label: "שיחות היום", value: "248", meta: "12% יותר מאתמול" },
       { label: "טופלו ע״י AI", value: "87%", meta: "מכלל השיחות" },
-      { label: "זמן מענה ממוצע", value: "0.8 שנ׳", meta: "ללא המתנה" },
+      { label: "זמן מענה", value: "מיידי", meta: "בלי תור המתנה" },
       { label: "תורים שנקבעו", value: "64", meta: "18+ מאתמול" },
     ],
     chart: { title: "שיחות לפי שעה", now: "עכשיו", hours: ["08:00", "11:00", "15:00", "19:00"] },
@@ -135,15 +135,15 @@ const he = {
     },
     control: {
       title: "אתם בשליטה",
-      desc: "הסוכן עונה רק מתוך הידע שאישרתם, וכשהוא לא בטוח מעביר לצוות עם ההקשר.",
+      desc: "הסוכן עונה מתוך הידע שנתתם לו, וכשהוא לא בטוח מעביר לצוות עם ההקשר.",
       agent: "הסוכן",
       message: "את זה אני רוצה לבדוק עם הצוות. מעביר אותך לנציגה.",
       handoff: "הועבר ליעל, צוות שירות",
       handoffMeta: "עם סיכום השיחה עד עכשיו",
       handoffInitials: "יכ",
       now: "עכשיו",
-      knowledge: "ידע מאושר",
-      knowledgeValue: "42 מסמכים",
+      knowledge: "הידע של הסוכן",
+      knowledgeValue: "4 מקורות",
     },
     carouselLabel: "יכולות המוצר",
   },
@@ -163,14 +163,14 @@ const he = {
       },
       build: {
         title: "בונים את הסוכן יחד",
-        desc: "מהידע שלכם: שאלות נפוצות, מחירים ושעות. אתם מאשרים כל תשובה.",
-        label: "ידע מאושר",
+        desc: "מהידע שלכם: שאלות נפוצות, מחירים ושעות.",
+        label: "הידע של הסוכן",
         progress: "3 מתוך 4",
         sources: [
-          { name: "שאלות נפוצות", status: "מאושר", done: true },
-          { name: "מחירון ושירותים", status: "מאושר", done: true },
-          { name: "שעות פתיחה", status: "מאושר", done: true },
-          { name: "מדיניות ביטולים", status: "ממתין לאישור", done: false },
+          { name: "שאלות נפוצות", status: "נוסף", done: true },
+          { name: "מחירון ושירותים", status: "נוסף", done: true },
+          { name: "שעות פתיחה", status: "נוסף", done: true },
+          { name: "מדיניות ביטולים", status: "בהוספה", done: false },
         ],
       },
       answer: {
@@ -218,12 +218,12 @@ const he = {
       {
         id: "enterprise",
         name: "ארגונים",
-        desc: "לעסקים עם נפח שיחות גבוה, מרכזייה ושלוחות.",
+        desc: "לעסקים עם נפח שיחות גבוה.",
         price: "בהתאמה",
         usage: "לפי היקף ודרישות",
         cta: "התחברות",
         intro: "הכול בצמיחה, ועוד:",
-        features: ["חיבור דרך MCP", "מרכזייה פרטית ושלוחות", "5 שיחות AI במקביל ומעלה", "1,700 דקות סוכן בחודש ומעלה"],
+        features: ["חיבור דרך MCP", "5 שיחות AI במקביל ומעלה", "1,700 דקות סוכן בחודש ומעלה"],
         highlight: false,
       },
     ],
@@ -235,7 +235,7 @@ const he = {
     items: [
       {
         q: "מה קורה כשהסוכן לא יודע את התשובה?",
-        a: "הוא לא ממציא. הסוכן עונה רק מתוך הידע שאישרתם, וכשאין לו תשובה הוא אומר שהוא בודק ומעביר לנציג עם סיכום השיחה עד אותו רגע. הלקוח לא צריך לחזור על עצמו.",
+        a: "הוא לא ממציא. הסוכן עונה מתוך הידע שנתתם לו, וכשאין לו תשובה הוא אומר שהוא בודק ומעביר לנציג עם סיכום השיחה עד אותו רגע. הלקוח לא צריך לחזור על עצמו.",
       },
       {
         q: "הסוכן באמת מבין עברית?",
@@ -247,7 +247,7 @@ const he = {
       },
       {
         q: "כמה זמן לוקח להתחיל?",
-        a: "את הסוכן הראשון אנחנו בונים איתכם מתוך הידע שלכם, ואתם מאשרים כל תשובה לפני שהוא מדבר עם לקוחות.",
+        a: "את הסוכן הראשון אנחנו בונים איתכם מתוך הידע שלכם, ובודקים אותו יחד לפני שהוא מדבר עם לקוחות.",
       },
       {
         q: "אפשר לחבר את זה למערכות שלנו?",
@@ -262,7 +262,7 @@ const he = {
   },
   final: {
     title: ["נבנה איתכם", "את הסוכן הראשון."],
-    sub: "על השאלות האמיתיות של הלקוחות שלכם, בעברית. אתם מאשרים כל תשובה לפני שהוא עולה לאוויר.",
+    sub: "על השאלות האמיתיות של הלקוחות שלכם, בעברית.",
     primary: "התחברות",
     secondary: "לצפייה במחירים",
   },
@@ -340,7 +340,7 @@ const en: HomeContent = {
     kpis: [
       { label: "Calls today", value: "248", meta: "12% more than yesterday" },
       { label: "Handled by AI", value: "87%", meta: "of all calls" },
-      { label: "Avg. answer time", value: "0.8s", meta: "No waiting" },
+      { label: "Answer time", value: "Instant", meta: "No queue" },
       { label: "Bookings made", value: "64", meta: "+18 since yesterday" },
     ],
     chart: { title: "Calls by hour", now: "Now", hours: ["08:00", "11:00", "15:00", "19:00"] },
@@ -434,15 +434,15 @@ const en: HomeContent = {
     },
     control: {
       title: "You stay in control",
-      desc: "The agent only answers from knowledge you approved, and hands off to your team with context when it isn't sure.",
+      desc: "The agent answers from the knowledge you gave it, and hands off to your team with context when it isn't sure.",
       agent: "Agent",
       message: "I'd like to check that with the team. Transferring you now.",
       handoff: "Handed to Yael, support",
       handoffMeta: "With the call summary so far",
       handoffInitials: "YK",
       now: "Now",
-      knowledge: "Approved knowledge",
-      knowledgeValue: "42 documents",
+      knowledge: "Agent knowledge",
+      knowledgeValue: "4 sources",
     },
     carouselLabel: "Product capabilities",
   },
@@ -462,14 +462,14 @@ const en: HomeContent = {
       },
       build: {
         title: "Build the agent together",
-        desc: "From your own knowledge: FAQs, prices and hours. You approve every answer.",
-        label: "Approved knowledge",
+        desc: "From your own knowledge: FAQs, prices and hours.",
+        label: "Agent knowledge",
         progress: "3 of 4",
         sources: [
-          { name: "FAQs", status: "Approved", done: true },
-          { name: "Price list", status: "Approved", done: true },
-          { name: "Opening hours", status: "Approved", done: true },
-          { name: "Cancellation policy", status: "Awaiting approval", done: false },
+          { name: "FAQs", status: "Added", done: true },
+          { name: "Price list", status: "Added", done: true },
+          { name: "Opening hours", status: "Added", done: true },
+          { name: "Cancellation policy", status: "Adding", done: false },
         ],
       },
       answer: {
@@ -517,12 +517,12 @@ const en: HomeContent = {
       {
         id: "enterprise",
         name: "Enterprise",
-        desc: "For businesses with high call volume, a phone system and extensions.",
+        desc: "For businesses with high call volume.",
         price: "Custom",
         usage: "Based on volume and requirements",
         cta: "Log in",
         intro: "Everything in Growth, plus:",
-        features: ["Connect through MCP", "Private phone system and extensions", "5+ AI calls at a time", "1,700+ agent minutes a month"],
+        features: ["Connect through MCP", "5+ AI calls at a time", "1,700+ agent minutes a month"],
         highlight: false,
       },
     ],
@@ -534,7 +534,7 @@ const en: HomeContent = {
     items: [
       {
         q: "What happens when the agent doesn't know the answer?",
-        a: "It doesn't make things up. The agent only answers from knowledge you approved. When it has no answer, it says it will check and hands off to a person with the summary so far, so the customer never repeats themselves.",
+        a: "It doesn't make things up. The agent answers from the knowledge you gave it. When it has no answer, it says it will check and hands off to a person with the summary so far, so the customer never repeats themselves.",
       },
       {
         q: "Does the agent really understand Hebrew?",
@@ -546,7 +546,7 @@ const en: HomeContent = {
       },
       {
         q: "How long does it take to start?",
-        a: "We build the first agent with you from your own knowledge, and you approve every answer before it talks to customers.",
+        a: "We build the first agent with you from your own knowledge, and we test it together before it talks to customers.",
       },
       {
         q: "Can it connect to our systems?",
@@ -561,7 +561,7 @@ const en: HomeContent = {
   },
   final: {
     title: ["We'll build your", "first agent with you."],
-    sub: "Built on your customers' real questions, in Hebrew. You approve every answer before it goes live.",
+    sub: "Built on your customers' real questions, in Hebrew.",
     primary: "Log in",
     secondary: "See pricing",
   },
