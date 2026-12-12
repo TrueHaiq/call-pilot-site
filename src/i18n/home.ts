@@ -201,7 +201,7 @@ const he = {
         usage: "250 דקות סוכן בחודש",
         cta: "תאמו הדגמה",
         intro: "",
-        features: ["ניהול לידים ולקוחות", "חיבור לפייסבוק לידים ולאתר", "קו טלפון לנציג אנושי", "ניהול יומנים", "עד 3 אוטומציות", "סוכן AI אחד במקביל"],
+        features: ["ניהול לידים ולקוחות", "חיבור לפייסבוק לידים ולאתר", "קו טלפון לנציג אנושי", "ניהול יומנים", "עד 3 אוטומציות", "שיחת AI אחת במקביל"],
         highlight: false,
       },
       {
@@ -212,7 +212,7 @@ const he = {
         usage: "650 דקות סוכן בחודש",
         cta: "תאמו הדגמה",
         intro: "הכול בהתחלה, ועוד:",
-        features: ["אינטגרציה לווטסאפ", "3 סוכני AI במקביל", "בונוס הצטרפות: ₪120 במודלי AI"],
+        features: ["אינטגרציה לווטסאפ", "3 שיחות AI במקביל", "בונוס הצטרפות: ₪120 במודלי AI"],
         highlight: true,
       },
       {
@@ -223,7 +223,7 @@ const he = {
         usage: "לפי היקף ודרישות",
         cta: "דברו איתנו",
         intro: "הכול בצמיחה, ועוד:",
-        features: ["חיבור דרך MCP", "מרכזייה פרטית ושלוחות", "5 סוכני AI במקביל", "1,700 דקות סוכן בחודש"],
+        features: ["חיבור דרך MCP", "מרכזייה פרטית ושלוחות", "5 שיחות AI במקביל ומעלה", "1,700 דקות סוכן בחודש ומעלה"],
         highlight: false,
       },
     ],
@@ -501,7 +501,7 @@ const en: HomeContent = {
         usage: "250 agent minutes a month",
         cta: "Book a demo",
         intro: "",
-        features: ["Lead and customer management", "Facebook Lead Ads and website connection", "Phone line for a human rep", "Calendar management", "Up to 3 automations", "One AI agent at a time"],
+        features: ["Lead and customer management", "Facebook Lead Ads and website connection", "Phone line for a human rep", "Calendar management", "Up to 3 automations", "One AI call at a time"],
         highlight: false,
       },
       {
@@ -512,7 +512,7 @@ const en: HomeContent = {
         usage: "650 agent minutes a month",
         cta: "Book a demo",
         intro: "Everything in Starter, plus:",
-        features: ["WhatsApp integration", "3 AI agents at a time", "Joining bonus: ₪120 in AI models"],
+        features: ["WhatsApp integration", "3 AI calls at a time", "Joining bonus: ₪120 in AI models"],
         highlight: true,
       },
       {
@@ -523,7 +523,7 @@ const en: HomeContent = {
         usage: "Based on volume and requirements",
         cta: "Talk to us",
         intro: "Everything in Growth, plus:",
-        features: ["Connect through MCP", "Private phone system and extensions", "5 AI agents at a time", "1,700 agent minutes a month"],
+        features: ["Connect through MCP", "Private phone system and extensions", "5+ AI calls at a time", "1,700+ agent minutes a month"],
         highlight: false,
       },
     ],
