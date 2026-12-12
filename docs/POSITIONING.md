@@ -128,17 +128,16 @@ There's no customer proof yet, so the page design keeps **slots** for it and nev
 
 ## 9. Pricing and CTA
 
-- **Model:** per seat (human users) + AI usage (minutes / conversations). Public, in ₪, VAT stated ("לא כולל מע״מ" or "כולל מע״מ"), Israeli tax invoices.
-- **Price points (draft, set 2026-11-11, in the design; excl. VAT, billed annually, monthly billing +20%):**
+- **Model:** a fixed monthly price per business (one rep included) + ₪220 / month per extra rep, with AI minutes included per plan. Public, in ₪, VAT stated ("לא כולל מע״מ"), Israeli tax invoices. No commitment; cancel any time.
+- **Price points (set 2026-12-12 from the sales quote; excl. VAT, per month):**
 
-  | Plan | Per user / month | AI minutes included (per account) | Extra minute | Minimum users | First agent built with you |
+  | Plan (site name) | Quote name | Price | AI minutes included (reset monthly) | AI agents at a time | Adds |
   | --- | --- | --- | --- | --- | --- |
-  | התחלה | ₪169 | 200 | ₪0.99 | 1 | ₪990 one-time |
-  | צמיחה (recommended) | ₪289 | 1,000 | ₪0.89 | 3 | Included |
-  | ארגונים | Custom | Volume package | from ₪0.69 | 15 | Included, dedicated manager |
+  | התחלה | חבילה בסיסית | ₪199 | 250 | 1 | Leads and customers, Facebook Lead Ads and website connection, phone line for a human rep, calendars, up to 3 automations |
+  | צמיחה (recommended) | חבילה מתקדמת | ₪499 | 650 | 3 | WhatsApp integration; joining bonus ₪120 in AI models |
+  | ארגונים | חבילת עסקים | ₪850 in the quote; shown on the site as "בהתאמה" (custom) | 1,700 | 5 | MCP, private phone system (PBX), ringtone and extensions; joining bonus ₪180 |
 
-  Assumes an all-in cost of about ₪0.30–0.40 per AI minute (speech recognition, language model, voice output, telephony). Confirm real unit cost before launch; if it is higher, raise the extra-minute price first.
-- **Recommendations to decide:** no 3-seat minimum (Aircall's top pricing complaint); include the customer dashboard and WhatsApp follow-up in every plan rather than selling them as add-ons; show an "Enterprise" tier for SSO, data residency and SLAs.
+  Extra AI minutes, one-time packs that don't expire (no refund for unused minutes): 100 for ₪99, 400 for ₪199 (most popular), 1,000 for ₪419. Optional one-time setup fee (agent, script and custom integrations), price per quote; everything can also be done in-app with the video guides. Minute packs and setup are not on the site yet.
 - **Primary CTA:** "Book a demo" (קביעת הדגמה / תאמו הדגמה, wording to finalize). The demo promise: we build your first agent with you, in Hebrew.
 - **Secondary CTA (for now):** "See pricing". Later: "Hear a call" once recordings or a demo number exist.
 - **Lead form:** marketing consent as a separate, unticked checkbox (spam law).
