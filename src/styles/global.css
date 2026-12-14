@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @import "@fontsource-variable/rubik";
-@import "@fontsource/nunito/latin-900.css";
 
 /* Sky direction (Figma "Hero v3"): Rubik, navy ink, sky blues, one warm amber for live states. */
 @theme {
@@ -31,7 +30,6 @@
 
   --font-sans: "Rubik Variable", "Rubik", ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-sans);
-  --font-wordmark: "Nunito", "Rubik Variable", sans-serif;
 
   --text-display: clamp(2.125rem, 1.2rem + 4.2vw, 5.25rem);
   --text-display--line-height: 1.15;

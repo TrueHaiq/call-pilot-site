@@ -4,6 +4,7 @@ import type { HomeContent } from "../../i18n/home";
 import type { Locale } from "../../i18n/ui";
 import { siteHref } from "../../i18n/links";
 import Logo from "./Logo.astro";
+import { WORDMARK } from "./wordmark";
 import Cloud from "./Cloud.astro";
 
 interface Props {
@@ -62,11 +63,19 @@ const { t, locale, cta = true } = Astro.props;
     </div>
   </footer>
 
-  <p
+  <!-- The wordmark, large and fading out, its foot cut off by the page's end -->
+  <svg
     aria-hidden="true"
-    dir="ltr"
     data-reveal
-    class="relative mt-6 -mb-[0.24em] text-center font-wordmark text-[17.5vw] leading-[0.8] font-black tracking-[-0.015em] text-transparent select-none lg:mt-10 lg:text-[262px]"
-    style="background: linear-gradient(180deg, rgb(255 255 255 / 0.32), rgb(255 255 255 / 0.02)); -webkit-background-clip: text; background-clip: text;"
-  >CALLPILOT</p>
+    viewBox="25 20 3282 620"
+    class="relative mx-auto mt-6 block h-auto w-[88vw] select-none lg:mt-10 lg:w-[1240px]"
+  >
+    <defs>
+      <linearGradient id="footer-wordmark-fade" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="0" y2="640">
+        <stop offset="0" stop-color="#fff" stop-opacity="0.32" />
+        <stop offset="1" stop-color="#fff" stop-opacity="0.02" />
+      </linearGradient>
+    </defs>
+    <path d={WORDMARK} fill="url(#footer-wordmark-fade)" />
+  </svg>
 </div>
