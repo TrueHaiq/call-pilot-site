@@ -6,5 +6,8 @@
   "assets": {
     "directory": "./dist"
   },
-  "routes": [{ "pattern": "landing.callpilot.co.il", "custom_domain": true }]
+  "routes": [
+    { "pattern": "callpilot.co.il", "custom_domain": true },
+    { "pattern": "landing.callpilot.co.il", "custom_domain": true }
+  ]
 }
