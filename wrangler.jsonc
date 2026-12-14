@@ -8,6 +8,7 @@
   },
   "routes": [
     { "pattern": "callpilot.co.il", "custom_domain": true },
+    { "pattern": "www.callpilot.co.il", "custom_domain": true },
     { "pattern": "landing.callpilot.co.il", "custom_domain": true }
   ]
 }
