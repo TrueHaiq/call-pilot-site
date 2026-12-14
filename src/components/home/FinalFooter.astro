@@ -47,7 +47,7 @@ const { t, locale, cta = true } = Astro.props;
     <div class="flex flex-col gap-7 border-t border-white/25 pt-8 lg:flex-row lg:justify-between lg:rtl:flex-row-reverse lg:gap-0 lg:pt-10">
       <div class="flex flex-col gap-4 max-lg:items-center">
         <Logo size="md" />
-        <p class="hidden text-[14px] text-white/75 lg:block">{t.footer.copyright}</p>
+        <p class="hidden items-center gap-3 text-[14px] text-white/75 lg:flex">{t.footer.copyright}<span aria-hidden="true">·</span><a href={siteHref(locale, t.footer.accessibility.href, cta)} class="rounded text-white/80 underline-offset-4 hover:text-white hover:underline">{t.footer.accessibility.label}</a></p>
       </div>
       <nav aria-label="Footer" class="grid grid-cols-3 gap-4 lg:flex lg:gap-24">
         {t.footer.columns.map((col) => (
@@ -59,7 +59,7 @@ const { t, locale, cta = true } = Astro.props;
           </div>
         ))}
       </nav>
-      <p class="text-[13px] text-white/75 lg:hidden">{t.footer.copyright}</p>
+      <p class="flex items-center gap-3 text-[13px] text-white/75 lg:hidden">{t.footer.copyright}<span aria-hidden="true">·</span><a href={siteHref(locale, t.footer.accessibility.href, cta)} class="rounded text-white/80 underline-offset-4 hover:text-white hover:underline">{t.footer.accessibility.label}</a></p>
     </div>
   </footer>
 

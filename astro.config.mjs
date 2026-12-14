@@ -7,7 +7,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   // Live URL (Cloudflare, company account).
-  site: 'https://landing.callpilot.co.il',
+  site: 'https://callpilot.co.il',
 
   i18n: {
     defaultLocale: 'he',

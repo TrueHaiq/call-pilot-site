@@ -288,19 +288,19 @@ const he = {
         title: "משפטי",
         links: [
           { label: "מדיניות פרטיות", href: "privacy" },
-          { label: "הצהרת נגישות", href: "accessibility" },
           { label: "תנאי שימוש", href: "terms" },
           { label: "מדיניות עוגיות", href: "privacy#cookies" },
         ],
       },
     ],
     copyright: "© 2026 CallPilot",
+    accessibility: { label: "הצהרת נגישות", href: "accessibility" },
   },
 };
 
 export type FooterLink = { label: string; href: string | null };
 export type HomeContent = Omit<typeof he, "footer"> & {
-  footer: { columns: { title: string; links: FooterLink[] }[]; copyright: string };
+  footer: { columns: { title: string; links: FooterLink[] }[]; copyright: string; accessibility: FooterLink };
 };
 
 const en: HomeContent = {
@@ -587,13 +587,13 @@ const en: HomeContent = {
         title: "Legal",
         links: [
           { label: "Privacy policy", href: "privacy" },
-          { label: "Accessibility statement", href: "accessibility" },
           { label: "Terms of use", href: "terms" },
           { label: "Cookie policy", href: "privacy#cookies" },
         ],
       },
     ],
     copyright: "© 2026 CallPilot",
+    accessibility: { label: "Accessibility statement", href: "accessibility" },
   },
 };
 

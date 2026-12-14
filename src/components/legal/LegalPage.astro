@@ -18,7 +18,8 @@ const { locale, slug } = Astro.props;
 const doc = legal[slug][locale];
 const ui = legalUi[locale];
 const t = home[locale];
-const slugs: LegalSlug[] = ["privacy", "terms", "accessibility"];
+// Privacy and terms switch between each other; the accessibility statement stands alone.
+const slugs: LegalSlug[] = slug === "accessibility" ? [] : ["privacy", "terms"];
 const pad = (n: number) => String(n).padStart(2, "0");
 
 // Splits text into plain runs, links to the other legal page ([label](terms)) and placeholders ({{...}}).
@@ -45,7 +46,7 @@ const inline = (text: string): Run[] =>
     ></div>
 
     <div class="relative z-10 mx-auto flex max-w-[860px] flex-col items-center px-5 pt-[120px] pb-[176px] text-center text-white lg:pt-[176px] lg:pb-[230px]" data-reveal>
-      <nav aria-label={ui.docsLabel} class="glass-dark inline-flex rounded-full p-1 text-[14px] lg:text-[15px]">
+      {slugs.length > 0 && <nav aria-label={ui.docsLabel} class="glass-dark inline-flex rounded-full p-1 text-[14px] lg:text-[15px]">
         {slugs.map((s) => (
           <a
             href={getRelativeLocaleUrl(locale, s)}
@@ -55,8 +56,8 @@ const inline = (text: string): Run[] =>
             {ui.tabs[s]}
           </a>
         ))}
-      </nav>
-      <h1 class="mt-6 text-balance text-[40px] leading-[1.15] font-bold tracking-[-0.02em] lg:mt-8 lg:text-[72px] lg:leading-[1.1]">{doc.title}</h1>
+      </nav>}
+      <h1 class:list={["text-balance text-[40px] leading-[1.15] font-bold tracking-[-0.02em] lg:text-[72px] lg:leading-[1.1]", slugs.length > 0 && "mt-6 lg:mt-8"]}>{doc.title}</h1>
       <p class="mt-4 max-w-[540px] text-[16px] leading-[1.6] text-balance text-white/90 lg:mt-5 lg:max-w-[600px] lg:text-[20px]">{doc.lead}</p>
       <p class="mt-6 inline-flex items-center gap-2 text-[14px] text-white/90 lg:mt-7 lg:text-[15px]">
         <span class="size-1.5 rounded-full bg-amber" aria-hidden="true"></span>
