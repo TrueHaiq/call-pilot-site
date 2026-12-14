@@ -1,4 +1,5 @@
 ---
+import LogoMark from "./LogoMark.astro";
 import type { HomeContent } from "../../i18n/home";
 import Icon from "./Icon.astro";
 import Cloud from "./Cloud.astro";
@@ -57,12 +58,12 @@ const panel = "select-none mt-[18px] flex flex-1 flex-col rounded-[16px] bg-pane
         <path d={d} stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0.01 11" mask="url(#how-path-reveal)" />
         <circle cx="104" cy={tops[2] - 30} r="7" fill="#f0a830" stroke="white" stroke-width="3" class="how-card how-landing" style="--k:0.9" />
       </svg>
-      <span class="logo-mark absolute top-[50px] start-[48px] h-[39px] w-[44px] text-white"></span>
+      <LogoMark class="absolute top-[50px] start-[48px] h-[39px] w-[44px] text-white" />
     </li>
 
     <!-- Mobile/tablet: logo and dotted links between stacked cards -->
     <li aria-hidden="true" class="flex flex-col items-center xl:hidden">
-      <span class="logo-mark h-[35px] w-10 text-white"></span>
+      <LogoMark class="h-[35px] w-10 text-white" />
       <span class="my-1.5 h-[34px] border-s-[3.5px] border-dotted border-white/95"></span>
     </li>
 

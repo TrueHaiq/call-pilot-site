@@ -1,0 +1,39 @@
+---
+// The pilot helmet mark (public/brand/logo-mark.svg, 144×127, visor stripes cut out), drawn inline in
+// currentColor. Not a CSS mask: iOS Safari rasterises mask images at 1× and the mark came out blurry
+// on phones. Size it with the class (width and height).
+interface Props {
+  class?: string;
+}
+const { class: cls } = Astro.props;
+// several marks on one page: unique, plain ids for url(#...)
+const uid = Math.random().toString(36).slice(2, 8);
+const maskId = `logo-m-${uid}`;
+const clipId = `logo-c-${uid}`;
+const HELMET =
+  "M40 108C40 70 66 46 100 46C134 46 160 70 160 108V140C160 146 156 150 150 150H146C142 150 140 147 140 143V112C140 94 124 82 100 82C76 82 60 94 60 112V143C60 147 58 150 54 150H50C44 150 40 146 40 140Z";
+const MIC = "M161 143C161 160 150 167 133 166";
+const VISOR = "M74 105Q100 101 126 105A11 11 0 0 1 126 127Q100 123 74 127A11 11 0 0 1 74 105Z";
+const STRIPES = "M103 96L119 96L101 136L85 136ZM124 96L131 96L113 136L106 136Z";
+---
+
+<svg viewBox="28 46 144 127" class={cls} aria-hidden="true">
+  <defs>
+    <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200">
+      <circle cx="100" cy="110" r="56.5" fill="none" stroke="#fff" stroke-width="7"></circle>
+      <path d={HELMET} fill="#fff"></path>
+      <rect x="24" y="96" width="30" height="50" rx="15" fill="#000"></rect>
+      <rect x="146" y="96" width="30" height="50" rx="15" fill="#000"></rect>
+      <path d={MIC} fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"></path>
+      <rect x="107" y="155" width="33" height="22" rx="11" fill="#000"></rect>
+      <rect x="28" y="100" width="22" height="42" rx="11" fill="#fff"></rect>
+      <rect x="150" y="100" width="22" height="42" rx="11" fill="#fff"></rect>
+      <path d={MIC} fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"></path>
+      <rect x="111" y="159" width="25" height="14" rx="7" fill="#fff"></rect>
+      <path d={VISOR} fill="#fff"></path>
+      <clipPath id={clipId}><path d={VISOR}></path></clipPath>
+      <path d={STRIPES} fill="#000" clip-path={`url(#${clipId})`}></path>
+    </mask>
+  </defs>
+  <rect width="200" height="200" fill="currentColor" mask={`url(#${maskId})`}></rect>
+</svg>

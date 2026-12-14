@@ -1,9 +1,10 @@
 ---
 // Brand lockup, the same as the app's (call-pilot-app apps/web/src/ui/logo.tsx): the pilot helmet
-// mark (/brand/logo-mark.svg, 144×127, used as a mask so it takes currentColor) and the "CallPilot"
+// mark (LogoMark, inline SVG in currentColor) and the "CallPilot"
 // wordmark in Cal Sans (SIL OFL), outlined, tracking −0.03em (1000 units per em). The word's em is
 // 0.9 × the mark's width and the gap ≈ 0.42 × its cap height, so mark and word read as one.
 // Always laid out left-to-right: it is a Latin wordmark, also inside Hebrew pages.
+import LogoMark from "./LogoMark.astro";
 import { WORDMARK, WORDMARK_BOX } from "./wordmark";
 
 interface Props {
@@ -21,7 +22,7 @@ const em = dims.mark * 0.9;
 ---
 
 <span dir="ltr" translate="no" class:list={["inline-flex items-center", cls]} style={`gap:${dims.gap}px`}>
-  <span class="logo-mark shrink-0" style={`width:${dims.mark}px;height:${Math.round((dims.mark * 127) / 144)}px`} aria-hidden="true"></span>
+  <span class="flex shrink-0" style={`width:${dims.mark}px;height:${Math.round((dims.mark * 127) / 144)}px`} aria-hidden="true"><LogoMark class="size-full" /></span>
   <svg
     width={(em * box.w) / 1000}
     height={(em * box.h) / 1000}
